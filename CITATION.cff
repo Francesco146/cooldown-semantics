@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying paper and this archive. Version 1.0.0rc1 is a pre-publication release candidate; the persistent DOI, public repository URL and release date are added on publication (pending author approval)."
+type: software
+title: "Cooldown Policies in ICS Anomaly Detection: Alarm Masking and Threshold Calibration - Research Artifact"
+authors:
+  - family-names: Marastoni
+    given-names: Francesco
+  - family-names: Merro
+    given-names: Massimo
+version: 1.0.0rc1
+license: MIT
+keywords:
+  - ICS anomaly detection
+  - alarm cooldown
+  - alarm masking
+  - threshold calibration
+  - eventizer
+  - SWaT
+  - WADI
+  - reproducibility

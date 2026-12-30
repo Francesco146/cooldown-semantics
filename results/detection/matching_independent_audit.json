@@ -1,0 +1,31 @@
+{
+  "pass": true,
+  "error_count": 0,
+  "errors": [],
+  "checked_cell_rule_rows": 576,
+  "checked_per_episode_rows": 14112,
+  "threshold_diff_setting_count": 16,
+  "summary": {
+    "overlap": {
+      "diag_diff": 3,
+      "diag_trans": 5,
+      "same_dis": 0,
+      "same_count": 742,
+      "pub_diff": 1
+    },
+    "strict": {
+      "diag_diff": 10,
+      "diag_trans": 26,
+      "same_dis": 8,
+      "same_count": 742,
+      "pub_diff": 3
+    },
+    "near30": {
+      "diag_diff": 3,
+      "diag_trans": 5,
+      "same_dis": 0,
+      "same_count": 742,
+      "pub_diff": 1
+    }
+  }
+}

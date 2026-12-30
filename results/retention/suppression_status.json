@@ -1,0 +1,18 @@
+{
+ "10": {
+  "detected_overlap_pairs": 850,
+  "vacuous_full_support_pairs": 567,
+  "perturbable_pairs": 283,
+  "certificate_status": "no established non-vacuous arbitrary-addition coverage certificate (c > g)",
+  "guaranteed_retained_fraction": null,
+  "note": "Absence of an established certificate is not evidence of actual coverage loss; vacuous full-support pairs are reported separately and carry no robustness evidence."
+ },
+ "6": {
+  "detected_overlap_pairs": 779,
+  "vacuous_full_support_pairs": 406,
+  "perturbable_pairs": 373,
+  "certificate_status": "no established non-vacuous arbitrary-addition coverage certificate (c > g)",
+  "guaranteed_retained_fraction": null,
+  "note": "Absence of an established certificate is not evidence of actual coverage loss; vacuous full-support pairs are reported separately and carry no robustness evidence."
+ }
+}

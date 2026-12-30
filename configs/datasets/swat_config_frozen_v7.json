@@ -1,0 +1,353 @@
+{
+  "frozen_utc": "2026-10-02",
+  "document": "SWaT validation configuration \u2014 frozen before any score was computed",
+  "dataset": {
+    "name": "SWaT 2015, normal operation (A1 & A2, Dec 2015)",
+    "source": "iTrust/SUTD official distribution, obtained by the authors under data agreement",
+    "file": "SWaT_Dataset_Normal_v1.xlsx",
+    "sha256": "fb7bb0a9c10f86ad29d8f2ae4fd09284e7db70c76350f5b2afcca58d9ace6c49",
+    "size_bytes": 130566907,
+    "sheet": "Normal.csv",
+    "rows_incl_two_header_rows": 495002,
+    "data_rows": 495000,
+    "columns": 53,
+    "content": "Timestamp, 51 process tags, and a Normal/Attack label column that reads 'Normal' for all 495,000 rows",
+    "sampling_period_s": 1,
+    "span": [
+      "2015-12-22 16:30:00",
+      "2015-12-28 09:59:59"
+    ],
+    "span_hours": 137.5,
+    "gaps_s": [
+      1
+    ],
+    "nan_in_analysis_columns": 0,
+    "converted_csv": {
+      "file": "swat_orig.csv",
+      "sha256": "7acf4a6053379afa6086c3155a1abd8bd65ff2bf3ac111f46eb84dbd72d91fe9"
+    },
+    "supersedes_earlier_input": {
+      "description": "six per-PLC CSV files, a locally reprocessed copy of the same release",
+      "sha256": {
+        "PLC1.csv": "bd827151b2b7433e24a8b187bdf0ce28b3159994140da79df6572de5ed892999",
+        "PLC2.csv": "fcb90fcdc7933dcebe84cc50982e042390466fc7ec2cfcb8d0330c2a74ed502a",
+        "PLC3.csv": "dc1f914fc151021f544f7612057229c8a63b77208fba4a414613f440be6d0941",
+        "PLC4.csv": "b467911c58aa361acade48cac2cd79cb61af0b850edb0504f59b10160cbcc36b",
+        "PLC5.csv": "f4f1cd92e40a2aea83a943313e0252972a734e35864a60e3c89fb76a94ccb404",
+        "PLC6.csv": "91f08c889b54a3649636eb1a25a0835058abf962fb457db6cbf28bd87df34694"
+      }
+    }
+  },
+  "preprocessing": {
+    "startup_discard_h": 6,
+    "startup_discard_samples": 21600,
+    "rationale": "first six hours discarded a priori as startup/stabilisation; chosen and frozen before any score was computed; not claimed to be a canonical figure",
+    "split": {
+      "method": "chronological, no shuffle",
+      "fit_samples": 236700,
+      "fit_hours": 65.75,
+      "calibration_samples": 236700,
+      "calibration_hours": 65.75
+    },
+    "features": {
+      "selection_rule": "continuous process sensors only (FIT, LIT, AIT, DPIT, PIT)",
+      "excluded": "discrete actuators and status (MV, P, UV)",
+      "exclusion_rationale": "stated before results: for a z-based score, near-binary variables produce a very different tie structure and introduce a second methodological problem that is not the object of this study",
+      "columns": [
+        "FIT101",
+        "LIT101",
+        "AIT201",
+        "AIT202",
+        "AIT203",
+        "FIT201",
+        "DPIT301",
+        "FIT301",
+        "LIT301",
+        "AIT401",
+        "AIT402",
+        "FIT401",
+        "LIT401",
+        "AIT501",
+        "AIT502",
+        "AIT503",
+        "AIT504",
+        "FIT501",
+        "FIT502",
+        "FIT503",
+        "FIT504",
+        "PIT501",
+        "PIT502",
+        "PIT503",
+        "FIT601"
+      ],
+      "n_features": 25
+    },
+    "scaling": {
+      "type": "robust z",
+      "formula": "(x - median) / (1.4826*MAD + 1e-8)",
+      "statistics_source": "fit subset only; never the calibration subset",
+      "observed_min_MAD_on_fit": 6.405e-05,
+      "degenerate_MAD_count": 0,
+      "clipping": "none; robust z-scores are used unclipped"
+    }
+  },
+  "streams": {
+    "primary": {
+      "name": "pointwise Raw Max-Z",
+      "resolution": "1 Hz",
+      "score": "s_t = max_i |z_{i,t}|",
+      "purpose": "protocol validation: applies the published eventization at its native resolution",
+      "rate_denominator": "physical hours; one score sample = 1 s",
+      "duration_convention": "FAE denominator = (last sample timestamp - first sample timestamp) + one sampling period (1 s), expressed in hours"
+    },
+    "secondary_A": {
+      "name": "windowed Max-Z",
+      "window": 64,
+      "stride": 8,
+      "score": "s_k = max over the window and over i of |z_{i,t}|",
+      "purpose": "cross-resolution robustness, bridge to the HAI construction",
+      "caveat": "applying (2,5,2,10) to a stride-8 stream is NOT temporally equivalent to the published 1 Hz eventization; this run is not a replication of the closest-work protocol",
+      "rate_denominator": "physical hours actually covered by the score stream, not the number of score samples; one score sample corresponds to a stride of 8 s",
+      "timestamp_convention": "s_k is assigned to the window END timestamp t_k, i.e. the window spans [t_k-63, t_k] at 1 Hz",
+      "duration_convention": "FAE denominator = (last score timestamp - first score timestamp) + one stride (8 s), expressed in hours"
+    },
+    "secondary_B": {
+      "name": "pointwise PCA-SPE",
+      "resolution": "1 Hz",
+      "variance_retained": 0.95,
+      "fit": "PCA fitted on the fit subset only; SPE evaluated on calibration",
+      "purpose": "detector-family robustness",
+      "input": "the same 25 robust-z scaled continuous sensors as the Max-Z streams",
+      "score_formula": "SPE_t = || z_t - zhat_t ||_2^2, zhat_t the PCA reconstruction",
+      "components": "smallest number explaining >= 95% of fit-subset variance",
+      "timestamp_convention": "pointwise; s_t assigned to t",
+      "status": "retained as diagnostic arm; see AMENDMENT-005",
+      "observed_k_at_95pct": 1
+    },
+    "secondary_C": {
+      "name": "PCA-SPE-corr",
+      "resolution": "1 Hz",
+      "input": "the same 25 sensors, centred and scaled to unit variance on the fit subset only (PCA stage only)",
+      "variance_retained": 0.95,
+      "observed_k": 12,
+      "first_component_variance": 0.2443,
+      "score_formula": "SPE_t = || z_t - zhat_t ||_2^2",
+      "purpose": "detector-family robustness (replaces secondary_B in that role)"
+    }
+  },
+  "eventization": {
+    "order": "thresholding -> dilation -> merge -> minimum length -> cooldown",
+    "dilation_d": 2,
+    "merge_gap_g": 5,
+    "min_length_m": 2,
+    "cooldown_c": 10,
+    "units": "samples"
+  },
+  "calibration": {
+    "event_budgets_per_hour": [
+      0.1,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "duty_cap": 0.25,
+    "selection_rule": "lowest threshold in the feasible set of the stated mode (see feasibility_modes)",
+    "threshold_comparison": "y_t = 1[s_t >= tau]  (as published; NOT strict >)",
+    "operating_point_equivalence": {
+      "canonical_for_ordering": "tau1 ~ tau2 iff A_tau1 = A_tau2 (raw thresholded mask); preserves the ordered structure that the paper studies",
+      "operational": "tau1 ~ tau2 iff P(A_tau1) = P(A_tau2) (eventized sequence); recorded, never used to deduplicate the canonical set",
+      "note": "the earlier justification for raw equivalence -- that the duty cap distinguishes raw masks sharing an eventization -- no longer applies, since the duty cap is post-eventization. Raw equivalence is kept because it is the ordering the analysis is about."
+    },
+    "attainable_set": "under >=, the distinct calibration scores v_1<...<v_K are themselves the natural representatives: tau=v_1 gives the all-positive state, tau=v_j gives {s >= v_j}, and one threshold strictly above v_K (np.nextafter(v_K, +inf)) gives the empty state. K+1 operating points.",
+    "quantities_stored_per_operating_point": [
+      "A_tau (raw thresholded mask, 1[s >= tau])",
+      "P(A_tau) (eventized intervals)",
+      "O_raw = |A_tau|/T (pre-eventization; DIAGNOSTIC ONLY)",
+      "Duty_post = |union of eventized intervals|/T (USED BY THE DUTY CAP)",
+      "E = number of eventized events",
+      "FAE = E / physical_hours"
+    ],
+    "feasibility_modes": {
+      "event_budget_only": {
+        "feasible_iff": "FAE(tau) <= B",
+        "role": "ablation isolating the event-rate constraint, the object of the study"
+      },
+      "full_protocol": {
+        "feasible_iff": "FAE(tau) <= B AND Duty_post(tau) <= gamma",
+        "gamma": 0.25,
+        "role": "the complete published protocol"
+      },
+      "selection": "lowest threshold in the feasible set of the stated mode",
+      "note": "every result must state its mode. The all-positive point has O_raw = Duty_post = 100%, so it is the lowest feasible threshold under event_budget_only and never feasible under full_protocol."
+    },
+    "duty_definition": {
+      "Duty_post": "fraction of calibration indices covered by the union of the eventized alarm intervals; THIS is the published duty cap",
+      "O_raw": "|A_tau| / T before eventization; retained as a diagnostic only, not part of any constraint"
+    },
+    "grid_to_operating_point_mapping": "numpy.quantile with method='linear' returns interpolated values that are generally NOT observed scores. Each grid threshold tau_q is either applied directly as 1[s >= tau_q], or equivalently mapped to its attainable state by searchsorted(u, tau_q, side='left'). Snapping to the nearest observed score is forbidden.",
+    "full_protocol_component_counting": "connected components of the intersection {FAE <= B} AND {Duty_post <= gamma}, recomputed from scratch; NOT the number of F_B components containing at least one cap-passing point, because the cap can split a component as well as remove it"
+  },
+  "candidate_grids": {
+    "published": {
+      "q_min": 0.05,
+      "q_max": 0.9999,
+      "M": 5000
+    },
+    "variants": [
+      {
+        "q_min": 0.05,
+        "M": 1000
+      },
+      {
+        "q_min": 0.05,
+        "M": 100
+      },
+      {
+        "q_min": 0.0,
+        "M": 5000
+      }
+    ],
+    "quantile_implementation": {
+      "function": "numpy.quantile",
+      "method": "linear",
+      "numpy_version": "2.4.4",
+      "python_version": "3.12.3",
+      "deduplicate_thresholds": true
+    }
+  },
+  "frozen_decisions_not_to_be_changed_after_the_run": [
+    "6 h warm-up",
+    "50/50 chronological split",
+    "the 25-column feature set",
+    "score definitions of the three streams",
+    "budgets",
+    "q_min",
+    "M",
+    "eventization parameters"
+  ],
+  "reading_rules_fixed_in_advance": {
+    "both_streams_non_monotone": "non-monotonicity is robust to temporal aggregation",
+    "pointwise_only": "coarse temporal max-pooling can suppress the event-topology transitions responsible for non-monotonicity",
+    "windowed_only": "temporal aggregation may induce or amplify the phenomenon; Proposition 1 stands but relevance to the native 1 Hz protocol is reduced",
+    "neither": "the theory stands; SWaT provides no empirical support under this predefined configuration, and the configuration is not changed retroactively"
+  },
+  "version": "v7",
+  "supersedes": {
+    "version": "v6",
+    "sha256": "18bac8ea88180d82feef43ba9e275d6285aee370f9f0e53b22a257045aff7430",
+    "chain": [
+      "v1 b1157f6d",
+      "v2 c48471e7",
+      "v3 fdc3681a",
+      "v4 77ab4a9d",
+      "v5 27f98fec",
+      "v5.1 642c910f",
+      "v6 18bac8ea"
+    ],
+    "status": "data-provenance correction; re-executed, results unchanged",
+    "amendment": {
+      "file": "AMENDMENT-006_SWaT_provenance_2026-10-05.md",
+      "sha256": "8b692df3aec5223049d8d3dff946a2de62ec40269a5380af98cb9e66bf89ca02"
+    }
+  },
+  "retroactive_note_on_HAI": {
+    "issue": "the same omission of the all-positive point applies to the HAI numbers in theory_and_claims.tex",
+    "impact_measured": "attainable operating points 11,436 -> 11,437; feasible component counts unchanged at B=0.1/0.2/0.5/1.0; the lowest-feasible occupancy becomes exactly 100.00% instead of 99.98%, with 1 event and 0.0149 events/h",
+    "consequence": "the always-on statement becomes exact rather than approximate; theory_and_claims.tex needs this factual correction",
+    "status": "applied",
+    "theory_document": {
+      "file": "theory_and_claims_v4.tex",
+      "sha256": "48195122004bb3b2e52b274624b8d8bbc3137b408ba764f9b4ab27d0a3d1f698"
+    },
+    "published_semantics_recheck": {
+      "performed": "before any SWaT score, under >= and Duty_post",
+      "attainable_operating_points": 11437,
+      "non_monotone_steps": 406,
+      "components_and_published_grid_coverage": {
+        "0.1": {
+          "components": 2,
+          "grid_represents": 1,
+          "full_protocol_components": 1
+        },
+        "0.2": {
+          "components": 5,
+          "grid_represents": 4,
+          "full_protocol_components": 2
+        },
+        "0.5": {
+          "components": 4,
+          "grid_represents": 3,
+          "full_protocol_components": 3
+        },
+        "1.0": {
+          "components": 3,
+          "grid_represents": 3,
+          "full_protocol_components": 1
+        }
+      },
+      "all_positive_point": {
+        "O_raw": 1.0,
+        "Duty_post": 1.0,
+        "E": 1,
+        "FAE_per_hour": 0.0149
+      },
+      "implementation_error_found_and_fixed": "the first recheck tested grid membership by exact equality (np.isin) between attainable representatives and quantile values; with method='linear' only 39.2% of quantiles equal an observed score, so coverage was undercounted. Corrected by searchsorted mapping.",
+      "corrected_statement": "the published-style grid misses at least one feasible component at three of the four tested budgets; the earlier 'all four' claim was an artefact of the equality-test bug",
+      "quantile_grid": {
+        "distinct_values": 2942,
+        "exactly_equal_to_an_observed_score": 1152,
+        "distinct_attainable_states_reached": 2817
+      },
+      "final_effect_of_threshold_semantics": "after correcting the quantile-to-state mapping, published-grid coverage is 1/2, 4/5, 3/4, 3/3; the transient 2/3 result at B=1.0 was caused by the exact-equality mapping bug and is withdrawn"
+    }
+  },
+  "implementation": {
+    "module": "attainable.py",
+    "sha256": "09b7f5d1a69e757e56865acba5b533cb05ee4a2a799d30eae24f9d5b04023943",
+    "regression_tests": "python3 attainable.py --self-test",
+    "tests_cover": [
+      "direct threshold mask == searchsorted-mapped attainable state, for observed, interpolated, below-minimum and above-maximum thresholds",
+      "K+1 attainable states; first all-positive, last empty",
+      "tied-score semantics under >=",
+      "Proposition 1 counterexample under the published eventization",
+      "full-protocol components recomputed on the intersection, including the split case",
+      "HAI golden values: 11437 states, 406 non-monotone steps, 2942 quantiles -> 2817 states, coverage 1/2 4/5 3/4 3/3, full-protocol components 1 2 3 1"
+    ],
+    "status_at_freeze": "all tests pass",
+    "rule": "no ad hoc verification scripts; every check goes through this module",
+    "fast_sweep": {
+      "module": "fastsweep.py",
+      "sha256": "23279713d38bd76aefcb85f50fc0b181dde4f93d050cbf2c08d4e403751c9bc5",
+      "exactness": "alternative algorithm, not an approximation; validated differentially",
+      "validation": [
+        "500 random tied sequences, 0 mismatches",
+        "targeted gaps 13/14/15/16/20 and edge cases",
+        "real SWaT pointwise Max-Z, all 6623 states, identical on E/FAE/O_raw/Duty_post"
+      ]
+    }
+  },
+  "score_streams": {
+    "pointwise_maxz": {
+      "sha256": "e4d58cd17c276a663a13f5d9694e6a98856daa3b3e86066cc74eaf3db90d1846"
+    },
+    "windowed_maxz": {
+      "sha256": "5745d68611470bbddbf2e7c70e2a09962ed91bd5f6eb422a3b2e0b37b6d0a90c"
+    },
+    "pointwise_pca_spe": {
+      "sha256": "abe273468e3430e852ca5a3711cdc9e84505686112798e16c2d65856792bb4f1"
+    },
+    "pointwise_pca_spe_corr": {
+      "sha256": "4479e54174a126b6355502c48fe409541f1abb8bca50a2315e859b6a6abbbc9a"
+    }
+  },
+  "run": {
+    "directory": "swat_run_orig",
+    "manifest_sha256": "f8f9798ba45c1341b3156426122d53fea217cc8ad6022764c61d732b067ece7c",
+    "summary_sha256": "15ce2bfb234c6fd02ba694ba92885ef8cc56bca091fbf55725b3ee150d0e4a84",
+    "supersedes_run": {
+      "directory": "swat_run",
+      "summary_sha256": "0a04b62c289622bea5b50f251eed2f5475ddea24dea0093a71408a86870c22cb",
+      "status": "retained; superseded by the original-file run, which it matches in every compared cell"
+    }
+  }
+}

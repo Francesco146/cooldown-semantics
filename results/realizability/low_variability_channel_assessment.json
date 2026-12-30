@@ -1,0 +1,160 @@
+{
+  "swat": {
+    "channels": 25,
+    "mad_min": 6.407583e-05,
+    "mad_median": 0.12815200000000004,
+    "mad_max": 67.2503999999999,
+    "scale_min": 9.5008825558e-05,
+    "scale_median": 0.18999816520000004,
+    "scale_max": 99.70544304999984,
+    "channels_with_scale_below_1e_6": 0,
+    "channels_with_scale_below_1e_4": 1,
+    "channels_with_scale_below_1e_2": 7,
+    "reach_min": 1.3710755984650354,
+    "reach_median": 7.57771706372914,
+    "reach_max": 20909.63382234034,
+    "nominal_range_min": 2.30066376501599,
+    "nominal_range_median": 11.313080393913863,
+    "nominal_range_max": 20917.067262140034,
+    "top_reach_share": [
+      20909.63382234034,
+      18377.94451068211,
+      388.33610073558935,
+      162.93617917255074,
+      72.20589152453917
+    ],
+    "selected_pointwise_thresholds": [
+      {
+        "threshold": 3.092822502,
+        "channels_reaching": 20,
+        "channel_fraction": 0.8
+      },
+      {
+        "threshold": 3.114446202,
+        "channels_reaching": 20,
+        "channel_fraction": 0.8
+      },
+      {
+        "threshold": 390.461528414,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 391.163704127,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 18305.782793497,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 18307.130036758,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 18321.297141678,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 18328.043883323,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      },
+      {
+        "threshold": 18328.717504954,
+        "channels_reaching": 2,
+        "channel_fraction": 0.08
+      }
+    ],
+    "min_channels_reaching_any_selected_threshold": 2,
+    "max_channels_reaching_any_selected_threshold": 20
+  },
+  "wadi": {
+    "channels": 39,
+    "mad_min": 0.00010818999999999998,
+    "mad_median": 0.055318799999999994,
+    "mad_max": 239.709,
+    "scale_min": 0.00016041249399999995,
+    "scale_median": 0.08201566287999998,
+    "scale_max": 355.39256341,
+    "channels_with_scale_below_1e_6": 0,
+    "channels_with_scale_below_1e_4": 0,
+    "channels_with_scale_below_1e_2": 3,
+    "reach_min": 1.9465398717261613,
+    "reach_median": 30.709022613491207,
+    "reach_max": 12942.193580008803,
+    "nominal_range_min": 3.1483636442412157,
+    "nominal_range_median": 33.66356999244227,
+    "nominal_range_max": 12944.691907851022,
+    "top_reach_share": [
+      12942.193580008803,
+      519.5259675247531,
+      519.1828866794457,
+      301.7409642020687,
+      96.6504734139488
+    ],
+    "selected_pointwise_thresholds": [
+      {
+        "threshold": 1.284055802,
+        "channels_reaching": 39,
+        "channel_fraction": 1.0
+      },
+      {
+        "threshold": 11549.845674739,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12499.335307386,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12499.647003805,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12508.312164263,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12563.544769773,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12572.708644502,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12680.493266316,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12695.080658742,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12735.850550394,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      },
+      {
+        "threshold": 12769.139727982,
+        "channels_reaching": 1,
+        "channel_fraction": 0.02564102564102564
+      }
+    ],
+    "min_channels_reaching_any_selected_threshold": 1,
+    "max_channels_reaching_any_selected_threshold": 39
+  }
+}

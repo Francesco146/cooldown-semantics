@@ -1,0 +1,280 @@
+{
+  "schema": "SWEEP_TR_CERTIFICATE/2",
+  "question": "Overlap detections certified by the full Corollary 2 criteria at TR's selected thresholds in the cooldown sweep",
+  "criterion": "An episode overlap-detected by TR at the selected threshold is certified when either Corollary 2 condition holds: (a) the episode contains a score position of a masking-immune suffix [a(I)+lambda, b(I)] of a stage interval I of the thresholded attack support, lambda = max(0, c-g-1); or (b) the episode contains a position p of a stage interval I together with the c score positions before p (p-c,...,p all in the episode score-position set).",
+  "criteria": {
+    "expanded_or": "An episode overlap-detected by TR at the selected threshold is certified when either Corollary 2 condition holds: (a) the episode contains a score position of a masking-immune suffix [a(I)+lambda, b(I)] of a stage interval I of the thresholded attack support, lambda = max(0, c-g-1); or (b) the episode contains a position p of a stage interval I together with the c score positions before p (p-c,...,p all in the episode score-position set).",
+    "suffix_only": "Condition (a) alone: the episode contains a score position of a masking-immune suffix [a(I)+lambda, b(I)] of a stage interval I, lambda = max(0, c-g-1).",
+    "preceding_positions": "Condition (b) alone: the episode contains a position p of a stage interval I together with the c score positions immediately before p."
+  },
+  "guaranteed_native_fraction_note": "The preceding-position condition (b) certifies binary overlap retention only and does not add positions to the guaranteed native fraction; the retained-fraction records in results/retention/ use the suffix criterion.",
+  "params": {
+    "d": 2,
+    "g": 5,
+    "m": 2,
+    "mu": 1
+  },
+  "inputs": {
+    "calibration": "results/sensitivity/sweep_calibration.json",
+    "cells": "results/metadata/cells.json",
+    "attack_arrays": "twelve frozen .npy arrays (docs/DATA.md)"
+  },
+  "widths": {
+    "11": {
+      "c": 11,
+      "settings": 48,
+      "detected_overlap_pairs": 606,
+      "certified_pairs": 606,
+      "uncertified_pairs": 0,
+      "uncertified": [],
+      "preceding_condition_pairs": 593,
+      "certified_only_by_preceding_condition_pairs": 1,
+      "suffix_only": {
+        "certified_pairs": 605,
+        "certified_pairs_native": 605,
+        "uncertified_pairs": 1,
+        "uncertified": [
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.2,
+            "episode_id": 1,
+            "episode_start": 1754,
+            "episode_end": 2693
+          }
+        ]
+      },
+      "score_native_detection_mismatches": 0
+    },
+    "12": {
+      "c": 12,
+      "settings": 48,
+      "detected_overlap_pairs": 606,
+      "certified_pairs": 606,
+      "uncertified_pairs": 0,
+      "uncertified": [],
+      "preceding_condition_pairs": 591,
+      "certified_only_by_preceding_condition_pairs": 5,
+      "suffix_only": {
+        "certified_pairs": 601,
+        "certified_pairs_native": 601,
+        "uncertified_pairs": 5,
+        "uncertified": [
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.1,
+            "episode_id": 10,
+            "episode_start": 90685,
+            "episode_end": 90917
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.1,
+            "episode_id": 11,
+            "episode_start": 92140,
+            "episode_end": 92570
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.2,
+            "episode_id": 1,
+            "episode_start": 1754,
+            "episode_end": 2693
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "exhaustive_sub20k",
+            "budget": 0.1,
+            "episode_id": 10,
+            "episode_start": 90685,
+            "episode_end": 90917
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "exhaustive_sub20k",
+            "budget": 0.1,
+            "episode_id": 11,
+            "episode_start": 92140,
+            "episode_end": 92570
+          }
+        ]
+      },
+      "score_native_detection_mismatches": 0
+    },
+    "15": {
+      "c": 15,
+      "settings": 48,
+      "detected_overlap_pairs": 609,
+      "certified_pairs": 609,
+      "uncertified_pairs": 0,
+      "uncertified": [],
+      "preceding_condition_pairs": 594,
+      "certified_only_by_preceding_condition_pairs": 14,
+      "suffix_only": {
+        "certified_pairs": 595,
+        "certified_pairs_native": 595,
+        "uncertified_pairs": 14,
+        "uncertified": [
+          {
+            "stream": "swat_pointwise",
+            "domain": "published_grid",
+            "budget": 0.5,
+            "episode_id": 7,
+            "episode_start": 11410,
+            "episode_end": 12373
+          },
+          {
+            "stream": "swat_pointwise",
+            "domain": "published_grid",
+            "budget": 0.5,
+            "episode_id": 27,
+            "episode_start": 361191,
+            "episode_end": 361634
+          },
+          {
+            "stream": "swat_pointwise",
+            "domain": "exhaustive",
+            "budget": 0.5,
+            "episode_id": 7,
+            "episode_start": 11410,
+            "episode_end": 12373
+          },
+          {
+            "stream": "swat_pointwise",
+            "domain": "exhaustive",
+            "budget": 0.5,
+            "episode_id": 27,
+            "episode_start": 361191,
+            "episode_end": 361634
+          },
+          {
+            "stream": "swat_windowed",
+            "domain": "published_grid",
+            "budget": 0.5,
+            "episode_id": 18,
+            "episode_start": 142954,
+            "episode_end": 143650
+          },
+          {
+            "stream": "swat_windowed",
+            "domain": "published_grid",
+            "budget": 1.0,
+            "episode_id": 5,
+            "episode_start": 7255,
+            "episode_end": 7450
+          },
+          {
+            "stream": "swat_windowed",
+            "domain": "exhaustive",
+            "budget": 0.5,
+            "episode_id": 18,
+            "episode_start": 142954,
+            "episode_end": 143650
+          },
+          {
+            "stream": "swat_windowed",
+            "domain": "exhaustive",
+            "budget": 1.0,
+            "episode_id": 5,
+            "episode_start": 7255,
+            "episode_end": 7450
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.1,
+            "episode_id": 10,
+            "episode_start": 90685,
+            "episode_end": 90917
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.1,
+            "episode_id": 11,
+            "episode_start": 92140,
+            "episode_end": 92570
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "published_grid",
+            "budget": 0.2,
+            "episode_id": 2,
+            "episode_start": 3068,
+            "episode_end": 3510
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "exhaustive_sub20k",
+            "budget": 0.1,
+            "episode_id": 10,
+            "episode_start": 90685,
+            "episode_end": 90917
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "exhaustive_sub20k",
+            "budget": 0.1,
+            "episode_id": 11,
+            "episode_start": 92140,
+            "episode_end": 92570
+          },
+          {
+            "stream": "swat_pca_spe_corr",
+            "domain": "exhaustive_sub20k",
+            "budget": 0.2,
+            "episode_id": 2,
+            "episode_start": 3068,
+            "episode_end": 3510
+          }
+        ]
+      },
+      "score_native_detection_mismatches": 0
+    }
+  },
+  "reference_widths": {
+    "10": {
+      "c": 10,
+      "settings": 48,
+      "detected_overlap_pairs": 606,
+      "certified_pairs": 606,
+      "uncertified_pairs": 0,
+      "uncertified": [],
+      "preceding_condition_pairs": 593,
+      "certified_only_by_preceding_condition_pairs": 0,
+      "suffix_only": {
+        "certified_pairs": 606,
+        "certified_pairs_native": 606,
+        "uncertified_pairs": 0,
+        "uncertified": []
+      },
+      "score_native_detection_mismatches": 0
+    },
+    "6": {
+      "c": 6,
+      "settings": 48,
+      "detected_overlap_pairs": 606,
+      "certified_pairs": 606,
+      "uncertified_pairs": 0,
+      "uncertified": [],
+      "preceding_condition_pairs": 597,
+      "certified_only_by_preceding_condition_pairs": 0,
+      "suffix_only": {
+        "certified_pairs": 606,
+        "certified_pairs_native": 606,
+        "uncertified_pairs": 0,
+        "uncertified": []
+      },
+      "score_native_detection_mismatches": 0
+    }
+  },
+  "notes": [
+    "Thresholds are TR's selected sweep thresholds for the 48 settings per width (published_grid and the subsampled exhaustive domains).",
+    "Top-level certified_pairs uses the expanded OR criterion of Corollary 2; suffix_only.certified_pairs reports the earlier suffix-only certificate separately for comparison.",
+    "The certificate column counts episode-setting pairs, as in the retained-fraction records. The suffix-only score-space and native-space certificates agree on every pair; the preceding-position condition is a score-position condition.",
+    "At c = 10 and c = 6 the expanded procedure reproduces the retained-fraction records (606/606 certified pairs at both widths)."
+  ]
+}

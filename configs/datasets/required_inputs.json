@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "alternatives": [
+    {
+      "id": "canonical_arrays",
+      "description": "Preferred and smallest route: the twelve score arrays named in expected_empirical_artifacts.json. No raw dataset is needed if all arrays pass P3B verification."
+    },
+    {
+      "id": "source_regeneration",
+      "description": "Regeneration route: all four source datasets below, byte-identical to the frozen records."
+    }
+  ],
+  "source_regeneration": {
+    "SWaT_Dataset_Normal_v1.xlsx": {
+      "size_bytes": 130566907,
+      "sha256": "fb7bb0a9c10f86ad29d8f2ae4fd09284e7db70c76350f5b2afcca58d9ace6c49"
+    },
+    "SWaT_Dataset_Attack_v0.xlsx": {
+      "size_bytes": 116016616,
+      "sha256": "6cc72c24425453879bac1565cae4c6f35ad585a578510ab2a27b325d1bac2e8d"
+    },
+    "WADI_14days.csv": {
+      "size_bytes": 777536658,
+      "sha256": "a275bf4f6464d2ea12aa58050d878ed9ac99bbbc084b16d0a6ddfe1c32d052d9"
+    },
+    "WADI_attackdataLABLE.csv": {
+      "size_bytes": 109308247,
+      "sha256": "7c5877b21b8a5b4904e9feb00b1ef184932a6b8b12b3c46ee7d08ec2d3094aa2"
+    }
+  },
+  "strongly_preferred_support": [
+    "swat_attack_streams_meta.json",
+    "wadi_attack_streams_meta.json",
+    "swat_step2_attack_streams.py",
+    "step2_attack_streams.py"
+  ],
+  "admission_rule": "P3A may consume a regenerated stream only after exact hash-prefix plus length, distinct-count and finiteness validation. Structural-only similarity is not sufficient."
+}

@@ -1,0 +1,162 @@
+{
+  "count_units": {
+    "unique_threshold_group": 31,
+    "episode_setting_evaluation": 48,
+    "settings_per_group": [
+      1,
+      2,
+      4
+    ]
+  },
+  "root_cause_of_previous_discrepancy": {
+    "reported_group_level": {
+      "overlap": 200,
+      "strict": 10,
+      "near30": 195
+    },
+    "reported_setting_level": {
+      "overlap": 209,
+      "strict": 10,
+      "near30": 204
+    },
+    "explanation": "Section 4.2 summed group_vulnerable_episodes over 31 unique threshold groups and called the result episode-setting evaluations; section 5 summed the same sets once per logical setting (48). The difference is the multi-setting groups that carry vulnerability.",
+    "contributing_groups": [
+      {
+        "stream": "wadi_windowed",
+        "domain": "exhaustive",
+        "threshold": 12735.850550394163,
+        "settings": [
+          [
+            "exhaustive",
+            0.1
+          ],
+          [
+            "published_grid",
+            0.1
+          ]
+        ],
+        "group_vulnerable": {
+          "overlap": 9,
+          "strict": 0,
+          "near30": 9
+        },
+        "extra_setting_evaluations": {
+          "overlap": 9,
+          "strict": 0,
+          "near30": 9
+        }
+      }
+    ]
+  },
+  "totals": {
+    "group": {
+      "overlap": {
+        "detected": 440,
+        "vulnerable": 200,
+        "witness_pairs": 882,
+        "witness_positions": 262,
+        "max_simultaneous": 22
+      },
+      "strict": {
+        "detected": 71,
+        "vulnerable": 10,
+        "witness_pairs": 45,
+        "witness_positions": 45,
+        "max_simultaneous": 1
+      },
+      "near30": {
+        "detected": 440,
+        "vulnerable": 195,
+        "witness_pairs": 854,
+        "witness_positions": 234,
+        "max_simultaneous": 22
+      }
+    },
+    "setting": {
+      "overlap": {
+        "detected": 850,
+        "vulnerable": 209,
+        "witness_pairs": 927
+      },
+      "strict": {
+        "detected": 73,
+        "vulnerable": 10,
+        "witness_pairs": 45
+      },
+      "near30": {
+        "detected": 850,
+        "vulnerable": 204,
+        "witness_pairs": 899
+      }
+    }
+  },
+  "strata": {
+    "all_settings": {
+      "settings": 48,
+      "rules": {
+        "overlap": {
+          "detected": 850,
+          "vulnerable": 209
+        },
+        "strict": {
+          "detected": 73,
+          "vulnerable": 10
+        },
+        "near30": {
+          "detected": 850,
+          "vulnerable": 204
+        }
+      }
+    },
+    "admits_additions": {
+      "settings": 27,
+      "rules": {
+        "overlap": {
+          "detected": 283,
+          "vulnerable": 209
+        },
+        "strict": {
+          "detected": 73,
+          "vulnerable": 10
+        },
+        "near30": {
+          "detected": 283,
+          "vulnerable": 204
+        }
+      }
+    },
+    "no_admissible_addition": {
+      "settings": 21,
+      "rules": {
+        "overlap": {
+          "detected": 567,
+          "vulnerable": 0
+        },
+        "strict": {
+          "detected": 0,
+          "vulnerable": 0
+        },
+        "near30": {
+          "detected": 567,
+          "vulnerable": 0
+        }
+      }
+    }
+  },
+  "common_population": {
+    "detected": {
+      "overlap": 554,
+      "strict": 69,
+      "near30": 554
+    },
+    "suppression_vulnerable_in_common": {
+      "overlap": 208,
+      "strict": 9,
+      "near30": 203
+    }
+  },
+  "saturated_equals_no_addition": true,
+  "no_addition_settings": 21,
+  "subset_invariant_violations": 0,
+  "errors": []
+}

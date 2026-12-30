@@ -1,0 +1,159 @@
+{
+  "check_a": {
+    "stream": "swat_pca_spe_corr",
+    "policy": "coalescing",
+    "domain": "exhaustive",
+    "c": 10,
+    "candidates": 231990,
+    "budgets": {
+      "0.1": {
+        "feasible_candidates": 104,
+        "event_budget_only_violations": 50822,
+        "duty_cap_only_violations": 1922,
+        "both_violations": 179142,
+        "consecutive_feasible_pairs_with_intervening_event_violation": 0,
+        "phenomenon_present": false,
+        "examples": []
+      },
+      "0.2": {
+        "feasible_candidates": 446,
+        "event_budget_only_violations": 50480,
+        "duty_cap_only_violations": 2401,
+        "both_violations": 178663,
+        "consecutive_feasible_pairs_with_intervening_event_violation": 0,
+        "phenomenon_present": false,
+        "examples": []
+      },
+      "0.5": {
+        "feasible_candidates": 996,
+        "event_budget_only_violations": 49930,
+        "duty_cap_only_violations": 3680,
+        "both_violations": 177384,
+        "consecutive_feasible_pairs_with_intervening_event_violation": 2,
+        "phenomenon_present": true,
+        "examples": [
+          {
+            "left_index": 230985,
+            "left_threshold": 10.111270046440419,
+            "right_index": 230996,
+            "right_threshold": 10.130853912715757,
+            "event_budget_violations": 10,
+            "min_threshold": 10.112791174533786,
+            "max_threshold": 10.127302106005741
+          },
+          {
+            "left_index": 230996,
+            "left_threshold": 10.130853912715757,
+            "right_index": 231005,
+            "right_threshold": 10.145183712417644,
+            "event_budget_violations": 8,
+            "min_threshold": 10.131732253551979,
+            "max_threshold": 10.140827879600161
+          }
+        ]
+      },
+      "1.0": {
+        "feasible_candidates": 2555,
+        "event_budget_only_violations": 48371,
+        "duty_cap_only_violations": 5804,
+        "both_violations": 175260,
+        "consecutive_feasible_pairs_with_intervening_event_violation": 2,
+        "phenomenon_present": true,
+        "examples": [
+          {
+            "left_index": 229598,
+            "left_threshold": 8.968664328299383,
+            "right_index": 229621,
+            "right_threshold": 8.979188203992587,
+            "event_budget_violations": 22,
+            "min_threshold": 8.97016834090195,
+            "max_threshold": 8.978748394442253
+          },
+          {
+            "left_index": 229623,
+            "left_threshold": 8.981757235139519,
+            "right_index": 229645,
+            "right_threshold": 8.996334081694695,
+            "event_budget_violations": 21,
+            "min_threshold": 8.982151743147353,
+            "max_threshold": 8.992731208578508
+          }
+        ]
+      }
+    }
+  },
+  "check_b": {
+    "swat_pointwise": {
+      "candidates": 6623,
+      "upward_crossings": 12,
+      "downward_transitions": 13,
+      "first_upward": {
+        "index": 9,
+        "threshold_low": 3.1092836704226277,
+        "threshold_high": 3.1120921054488186,
+        "duty_low": 0.08673426277989016,
+        "duty_high": 0.9122898183354458
+      },
+      "exception_candidate": false
+    },
+    "swat_windowed": {
+      "candidates": 1567,
+      "upward_crossings": 6,
+      "downward_transitions": 7,
+      "first_upward": {
+        "index": 6,
+        "threshold_low": 3.170972941736292,
+        "threshold_high": 3.175080211815958,
+        "duty_low": 0.19124408384043273,
+        "duty_high": 0.998816768086545
+      },
+      "exception_candidate": false
+    },
+    "swat_pca_spe_corr": {
+      "candidates": 231990,
+      "upward_crossings": 98,
+      "downward_transitions": 99,
+      "first_upward": {
+        "index": 111,
+        "threshold_low": 0.13712634568650034,
+        "threshold_high": 0.13726318054596984,
+        "duty_low": 0.04841571609632446,
+        "duty_high": 0.9999493029150823
+      },
+      "exception_candidate": false
+    },
+    "wadi_pointwise": {
+      "candidates": 69646,
+      "upward_crossings": 6,
+      "downward_transitions": 7,
+      "first_upward": {
+        "index": 36,
+        "threshold_low": 1.3677607526053326,
+        "threshold_high": 1.3686593714942819,
+        "duty_low": 0.008250647733717371,
+        "duty_high": 0.9963938551688902
+      },
+      "exception_candidate": false
+    },
+    "wadi_windowed": {
+      "candidates": 18811,
+      "upward_crossings": 0,
+      "downward_transitions": 1,
+      "first_upward": null,
+      "exception_candidate": true
+    },
+    "wadi_pca_spe_corr": {
+      "candidates": 157328,
+      "upward_crossings": 67,
+      "downward_transitions": 68,
+      "first_upward": {
+        "index": 22,
+        "threshold_low": 0.2753095190941995,
+        "threshold_high": 0.27549494879262654,
+        "duty_low": 0.02102179063857368,
+        "duty_high": 0.9828604780746063
+      },
+      "exception_candidate": false
+    }
+  }
+}

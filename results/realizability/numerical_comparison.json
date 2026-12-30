@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "reference": "reference/expected_fdi_results.json",
+  "reproduced": "reproduced/fdi_results.json",
+  "exact_agreement": {
+    "reference": "expected_fdi_results.json (supplied)",
+    "reproduced": "fdi_results.json (this run)",
+    "settings": [
+      128,
+      128
+    ],
+    "key_sets_equal": true,
+    "gate_string_equal": true,
+    "range_criterion_equal": true,
+    "all_admissible_additions_realizable": {
+      "expected": true,
+      "reproduced": true
+    },
+    "group_summaries_equal": true,
+    "per_setting_field_mismatches": 0,
+    "total_admissible_additions": 17124993,
+    "total_fdi_realizable": 17124993,
+    "zero_addition_settings": 26,
+    "min_pca_residual_norm_sq_differences": {
+      "swat": {
+        "expected": 0.0014236069380827443,
+        "reproduced": 0.0014236069380841876,
+        "absolute_difference": 1.4432899320127035e-15,
+        "relative_difference": 1.0138261435817864e-12
+      },
+      "wadi": {
+        "expected": 0.04518837399711917,
+        "reproduced": 0.04518837399711906,
+        "absolute_difference": 1.1102230246251565e-16,
+        "relative_difference": 2.456877569208255e-15
+      }
+    },
+    "comparison_tolerance_used_by_check": "relative 1e-12 on rebuilt support density"
+  },
+  "support_equality": {
+    "threshold_rule": "support = (score >= threshold)",
+    "settings_checked": 128,
+    "rebuilt_vs_frozen_arrays": {
+      "swat": {
+        "pointwise": {
+          "rebuilt_length": 449919,
+          "frozen_length": 449919,
+          "identical_length": true,
+          "bitwise_identical": true,
+          "positions_differing": 0,
+          "max_abs_diff": 0.0,
+          "max_rel_diff": 0.0
+        },
+        "pca_spe_corr": {
+          "rebuilt_length": 449919,
+          "frozen_length": 449919,
+          "identical_length": true,
+          "bitwise_identical": true,
+          "positions_differing": 0,
+          "max_abs_diff": 0.0,
+          "max_rel_diff": 0.0
+        }
+      },
+      "wadi": {
+        "pointwise": {
+          "rebuilt_length": 172801,
+          "frozen_length": 172801,
+          "identical_length": true,
+          "bitwise_identical": true,
+          "positions_differing": 0,
+          "max_abs_diff": 0.0,
+          "max_rel_diff": 0.0
+        },
+        "pca_spe_corr": {
+          "rebuilt_length": 172801,
+          "frozen_length": 172801,
+          "identical_length": true,
+          "bitwise_identical": true,
+          "positions_differing": 0,
+          "max_abs_diff": 0.0,
+          "max_rel_diff": 0.0
+        }
+      }
+    },
+    "settings_with_zero_support_mismatch": 128,
+    "settings_with_zero_admissible_mismatch": 128,
+    "total_support_position_mismatches": 0,
+    "total_admissible_position_mismatches": 0,
+    "maximum_attack_support_density_difference": 0.0,
+    "exact_support_equality": true,
+    "stream_lengths": {
+      "swat_attack": 449919,
+      "wadi_attack": 172801
+    },
+    "sample_alignment": "rebuilt and frozen attack arrays have identical length and are bitwise identical"
+  },
+  "census_reconciliation": {
+    "authoritative_census": "c10_suppression_census.json, c6_suppression_census.json",
+    "deduplication": "census rows are unique threshold groups; a shared threshold contributes once",
+    "unique_census_groups": 43,
+    "settings_matching_a_census_group": 95,
+    "settings_not_covered_by_the_suppression_census": 33,
+    "not_covered_reason": "TR-selected thresholds with no suppression-selected threshold group",
+    "value_mismatches": 0
+  },
+  "boundary_and_missing_data": {
+    "pointwise_reach_vs_threshold": {
+      "swat": {
+        "max_reach": 20909.63382234034,
+        "min_threshold": 3.09282250205648,
+        "margin": 20906.540999838282
+      },
+      "wadi": {
+        "max_reach": 12942.193580008803,
+        "min_threshold": 1.2840558022547561,
+        "margin": 12940.909524206549
+      }
+    },
+    "exact_boundary_realizability_positions": 0,
+    "near_boundary_positions_within_1e_12": 0,
+    "minimum_pca_realizability_margin": 14.477274975844479,
+    "minimum_pointwise_realizability_margin": 173.05385202726393,
+    "wadi_forward_filled_cells_in_attack_stream": 0,
+    "admissible_positions_at_forward_filled_cells": 0,
+    "interpretation": "No realizability decision relies on exact equality with a threshold, and forward fill does not touch the attacked stream used for this check."
+  },
+  "tolerance_note": "The supplied gate compares rebuilt support density at relative 1e-12. No exact field was compared with a narrowed tolerance.",
+  "cause_note": "The PCA residual-norm difference is recorded, not attributed."
+}

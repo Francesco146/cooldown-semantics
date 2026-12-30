@@ -1,0 +1,576 @@
+{
+  "c": 10,
+  "groups": 31,
+  "settings": 48,
+  "admissible_sets_equal": true,
+  "totals": {
+    "admissible": 2384973,
+    "recomputed": 28670,
+    "sampled": 522,
+    "skipped_start_preserving": 2356303,
+    "merge_absorbed_start": 28670
+  },
+  "errors": [],
+  "skip_invariant": "An addition is skipped only when every baseline alarm keeps its start and has an equal-or-later end in the perturbed run (start_preserving_growth). That implies the perturbed coverage contains the baseline coverage and that no qualifying alarm start disappears, so overlap, strict post-onset and near-onset detection can only gain. A merge that absorbs a later separately-emitted alarm removes that start and is therefore recomputed, never skipped.",
+  "scope": "Exhaustive for the score-index lost/gained comparison against the external optimized kernel (all admissible additions, separate run). Here every addition that fails the start-preserving-growth invariant is fully recomputed and compared; additions satisfying it cannot lose detection and are confirmed on a deterministic sample. All reported maximising positions and witnesses are recomputed.",
+  "results": [
+    {
+      "stream": "swat_pointwise",
+      "threshold": 3.092822502056,
+      "settings": 4,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_pointwise",
+      "threshold": 18328.717504953627,
+      "settings": 2,
+      "admissible_additions": 449811,
+      "admissible_set_equal": true,
+      "recomputed": 210,
+      "sampled_monotone": 41,
+      "skipped_start_preserving": 449601,
+      "max_score_loss": 26,
+      "max_native_loss": 26,
+      "max_labelled_loss": 13,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_pointwise",
+      "threshold": 18307.130036758394,
+      "settings": 1,
+      "admissible_additions": 449439,
+      "admissible_set_equal": true,
+      "recomputed": 765,
+      "sampled_monotone": 41,
+      "skipped_start_preserving": 448674,
+      "max_score_loss": 27,
+      "max_native_loss": 27,
+      "max_labelled_loss": 23,
+      "vulnerable": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_pointwise",
+      "threshold": 390.461528414096,
+      "settings": 1,
+      "admissible_additions": 443302,
+      "admissible_set_equal": true,
+      "recomputed": 2040,
+      "sampled_monotone": 39,
+      "skipped_start_preserving": 441262,
+      "max_score_loss": 396,
+      "max_native_loss": 396,
+      "max_labelled_loss": 374,
+      "vulnerable": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      }
+    },
+    {
+      "stream": "swat_windowed",
+      "threshold": 3.170972941736,
+      "settings": 4,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_windowed",
+      "threshold": 18328.04388332296,
+      "settings": 1,
+      "admissible_additions": 56108,
+      "admissible_set_equal": true,
+      "recomputed": 210,
+      "sampled_monotone": 41,
+      "skipped_start_preserving": 55898,
+      "max_score_loss": 15,
+      "max_native_loss": 176,
+      "max_labelled_loss": 160,
+      "vulnerable": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_windowed",
+      "threshold": 18321.29714167833,
+      "settings": 1,
+      "admissible_additions": 56032,
+      "admissible_set_equal": true,
+      "recomputed": 345,
+      "sampled_monotone": 41,
+      "skipped_start_preserving": 55687,
+      "max_score_loss": 15,
+      "max_native_loss": 176,
+      "max_labelled_loss": 160,
+      "vulnerable": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      }
+    },
+    {
+      "stream": "swat_windowed",
+      "threshold": 18305.78279349706,
+      "settings": 1,
+      "admissible_additions": 55765,
+      "admissible_set_equal": true,
+      "recomputed": 765,
+      "sampled_monotone": 41,
+      "skipped_start_preserving": 55000,
+      "max_score_loss": 15,
+      "max_native_loss": 176,
+      "max_labelled_loss": 168,
+      "vulnerable": {
+        "overlap": 2,
+        "strict": 2,
+        "near30": 1
+      }
+    },
+    {
+      "stream": "swat_windowed",
+      "threshold": 3.453620570608,
+      "settings": 1,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "threshold": 0.129544628027,
+      "settings": 4,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "threshold": 13.318524535725,
+      "settings": 1,
+      "admissible_additions": 95046,
+      "admissible_set_equal": true,
+      "recomputed": 2311,
+      "sampled_monotone": 10,
+      "skipped_start_preserving": 92735,
+      "max_score_loss": 338375,
+      "max_native_loss": 338375,
+      "max_labelled_loss": 47777,
+      "vulnerable": {
+        "overlap": 25,
+        "strict": 0,
+        "near30": 25
+      }
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "threshold": 11.526339703199,
+      "settings": 1,
+      "admissible_additions": 77451,
+      "admissible_set_equal": true,
+      "recomputed": 9845,
+      "sampled_monotone": 8,
+      "skipped_start_preserving": 67606,
+      "max_score_loss": 342074,
+      "max_native_loss": 342074,
+      "max_labelled_loss": 47777,
+      "vulnerable": {
+        "overlap": 25,
+        "strict": 1,
+        "near30": 25
+      }
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "threshold": 10.28505457426,
+      "settings": 1,
+      "admissible_additions": 35955,
+      "admissible_set_equal": true,
+      "recomputed": 8185,
+      "sampled_monotone": 4,
+      "skipped_start_preserving": 27770,
+      "max_score_loss": 4899,
+      "max_native_loss": 4899,
+      "max_labelled_loss": 215,
+      "vulnerable": {
+        "overlap": 1,
+        "strict": 1,
+        "near30": 1
+      }
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "threshold": 8.938475029451,
+      "settings": 1,
+      "admissible_additions": 7472,
+      "admissible_set_equal": true,
+      "recomputed": 691,
+      "sampled_monotone": 1,
+      "skipped_start_preserving": 6781,
+      "max_score_loss": 19791,
+      "max_native_loss": 19791,
+      "max_labelled_loss": 1685,
+      "vulnerable": {
+        "overlap": 5,
+        "strict": 0,
+        "near30": 4
+      }
+    },
+    {
+      "stream": "wadi_pointwise",
+      "threshold": 1.284055802255,
+      "settings": 4,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "wadi_pointwise",
+      "threshold": 12769.13972798154,
+      "settings": 1,
+      "admissible_additions": 78300,
+      "admissible_set_equal": true,
+      "recomputed": 212,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 78088,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      }
+    },
+    {
+      "stream": "wadi_pointwise",
+      "threshold": 12695.080658742208,
+      "settings": 1,
+      "admissible_additions": 78277,
+      "admissible_set_equal": true,
+      "recomputed": 257,
+      "sampled_monotone": 18,
+      "skipped_start_preserving": 78020,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      }
+    },
+    {
+      "stream": "wadi_pointwise",
+      "threshold": 12572.708644502469,
+      "settings": 1,
+      "admissible_additions": 78182,
+      "admissible_set_equal": true,
+      "recomputed": 368,
+      "sampled_monotone": 18,
+      "skipped_start_preserving": 77814,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      }
+    },
+    {
+      "stream": "wadi_pointwise",
+      "threshold": 11549.84567473903,
+      "settings": 1,
+      "admissible_additions": 55411,
+      "admissible_set_equal": true,
+      "recomputed": 277,
+      "sampled_monotone": 13,
+      "skipped_start_preserving": 55134,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 12735.850550394163,
+      "settings": 2,
+      "admissible_additions": 9715,
+      "admissible_set_equal": true,
+      "recomputed": 75,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 9640,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 12671.267052303298,
+      "settings": 1,
+      "admissible_additions": 9688,
+      "admissible_set_equal": true,
+      "recomputed": 120,
+      "sampled_monotone": 18,
+      "skipped_start_preserving": 9568,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 11987.592126084648,
+      "settings": 1,
+      "admissible_additions": 7888,
+      "admissible_set_equal": true,
+      "recomputed": 217,
+      "sampled_monotone": 14,
+      "skipped_start_preserving": 7671,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 11912.036914032398,
+      "settings": 1,
+      "admissible_additions": 7375,
+      "admissible_set_equal": true,
+      "recomputed": 210,
+      "sampled_monotone": 14,
+      "skipped_start_preserving": 7165,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 12671.391730871042,
+      "settings": 1,
+      "admissible_additions": 9688,
+      "admissible_set_equal": true,
+      "recomputed": 120,
+      "sampled_monotone": 18,
+      "skipped_start_preserving": 9568,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 11988.76179035377,
+      "settings": 1,
+      "admissible_additions": 7897,
+      "admissible_set_equal": true,
+      "recomputed": 217,
+      "sampled_monotone": 14,
+      "skipped_start_preserving": 7680,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      }
+    },
+    {
+      "stream": "wadi_windowed",
+      "threshold": 11911.97993609155,
+      "settings": 1,
+      "admissible_additions": 7375,
+      "admissible_set_equal": true,
+      "recomputed": 210,
+      "sampled_monotone": 14,
+      "skipped_start_preserving": 7165,
+      "max_score_loss": 11781,
+      "max_native_loss": 94304,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      }
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "threshold": 0.256624188725,
+      "settings": 4,
+      "admissible_additions": 0,
+      "admissible_set_equal": true,
+      "recomputed": 0,
+      "sampled_monotone": 0,
+      "skipped_start_preserving": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "vulnerable": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      }
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "threshold": 134.544399866333,
+      "settings": 1,
+      "admissible_additions": 77535,
+      "admissible_set_equal": true,
+      "recomputed": 75,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 77460,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "threshold": 70.280487308797,
+      "settings": 1,
+      "admissible_additions": 77530,
+      "admissible_set_equal": true,
+      "recomputed": 90,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 77440,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "threshold": 41.20751373698,
+      "settings": 1,
+      "admissible_additions": 76998,
+      "admissible_set_equal": true,
+      "recomputed": 315,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 76683,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "threshold": 30.34988524502,
+      "settings": 1,
+      "admissible_additions": 76733,
+      "admissible_set_equal": true,
+      "recomputed": 540,
+      "sampled_monotone": 19,
+      "skipped_start_preserving": 76193,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "vulnerable": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      }
+    }
+  ]
+}

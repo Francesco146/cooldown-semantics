@@ -1,0 +1,26 @@
+# Python and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+
+# Virtual environments and local working directories
+.venv/
+.venv-learned/
+venv/
+work/
+
+# Local data and generated score arrays (not redistributable)
+*.npy
+*.npz
+*.xlsx
+local/
+arrays/
+
+# Distribution archives
+dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db

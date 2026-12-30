@@ -1,0 +1,13 @@
+{
+  "fields": {
+    "attack_duty": "score-index coverage positions / T (alias, legacy name)",
+    "longest_alarm_fraction": "score-index longest alarm / T (alias, legacy name)",
+    "attack_duty_score_index": "score-index coverage positions / T",
+    "longest_alarm_fraction_score_index": "score-index longest alarm / T",
+    "attack_duty_native": "native alarm samples / native attack partition length (harness attack_partition_duty)",
+    "longest_alarm_fraction_native": "longest native alarm / native attack partition length (harness max_alarm_fraction)",
+    "attack_support_density": "attack support points / T (score-index)",
+    "alarm_count": "number of emitted alarm intervals"
+  },
+  "generated_by": "experiments/detection/add_native_workload_metrics.py"
+}

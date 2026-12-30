@@ -1,0 +1,634 @@
+{
+  "interpretation": "Each policy is compared to the stored attack-stream `events` at the stored threshold; counts are cells with an exact event-list match.",
+  "match_counts": {
+    "tr": 48,
+    "coalesce": 25,
+    "suppression": 25
+  },
+  "records": [
+    {
+      "cell": "swat_pca_spe_corr::exhaustive::B=0.1",
+      "stream": "swat_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 13.141177812690728,
+      "event_count": 193,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::exhaustive::B=0.2",
+      "stream": "swat_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 11.600692929194377,
+      "event_count": 780,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::exhaustive::B=0.5",
+      "stream": "swat_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 10.645795507049607,
+      "event_count": 984,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::exhaustive::B=1.0",
+      "stream": "swat_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 9.785063879025866,
+      "event_count": 398,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::published_grid::B=0.1",
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 13.318524535724835,
+      "event_count": 193,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::published_grid::B=0.2",
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 12.621642611408289,
+      "event_count": 278,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::published_grid::B=0.5",
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 10.66327922326004,
+      "event_count": 991,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pca_spe_corr::published_grid::B=1.0",
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 9.794792409958372,
+      "event_count": 410,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pointwise::exhaustive::B=0.1",
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 18328.04388332296,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::exhaustive::B=0.2",
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 18321.29714167833,
+      "event_count": 23,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::exhaustive::B=0.5",
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 18305.78279349706,
+      "event_count": 52,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_pointwise::exhaustive::B=1.0",
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 391.1637041267551,
+      "event_count": 136,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::published_grid::B=0.1",
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 18328.717504953627,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::published_grid::B=0.2",
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 18328.717504953627,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::published_grid::B=0.5",
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 18307.130036758394,
+      "event_count": 51,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_pointwise::published_grid::B=1.0",
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 390.4615284140956,
+      "event_count": 136,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::exhaustive::B=0.1",
+      "stream": "swat_windowed",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 18328.04388332296,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::exhaustive::B=0.2",
+      "stream": "swat_windowed",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 18321.29714167833,
+      "event_count": 23,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::exhaustive::B=0.5",
+      "stream": "swat_windowed",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 18305.78279349706,
+      "event_count": 51,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::exhaustive::B=1.0",
+      "stream": "swat_windowed",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 399.2567417523029,
+      "event_count": 131,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "swat_windowed::published_grid::B=0.1",
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 18328.04388332296,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::published_grid::B=0.2",
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 18321.29714167833,
+      "event_count": 23,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::published_grid::B=0.5",
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 18305.78279349706,
+      "event_count": 51,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "swat_windowed::published_grid::B=1.0",
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 410.41370813231055,
+      "event_count": 131,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::exhaustive::B=0.1",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 104.44014199102233,
+      "event_count": 5,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::exhaustive::B=0.2",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 63.573738379930404,
+      "event_count": 7,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::exhaustive::B=0.5",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 41.02406484556698,
+      "event_count": 21,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::exhaustive::B=1.0",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 30.409429354511587,
+      "event_count": 37,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::published_grid::B=0.1",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 134.5443998663553,
+      "event_count": 5,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::published_grid::B=0.2",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 70.28048730881514,
+      "event_count": 6,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::published_grid::B=0.5",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 41.207513736992205,
+      "event_count": 21,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_pca_spe_corr::published_grid::B=1.0",
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 31.085639975322845,
+      "event_count": 36,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::exhaustive::B=0.1",
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 12735.850550394163,
+      "event_count": 20,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::exhaustive::B=0.2",
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 12680.493266316278,
+      "event_count": 22,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::exhaustive::B=0.5",
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 12563.54476977336,
+      "event_count": 30,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::exhaustive::B=1.0",
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 12499.647003805081,
+      "event_count": 50,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::published_grid::B=0.1",
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 12769.13972798154,
+      "event_count": 20,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::published_grid::B=0.2",
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 12695.080658742208,
+      "event_count": 23,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::published_grid::B=0.5",
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 12572.708644502469,
+      "event_count": 29,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_pointwise::published_grid::B=1.0",
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 12508.31216426322,
+      "event_count": 41,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_windowed::exhaustive::B=0.1",
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 12735.850550394163,
+      "event_count": 5,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_windowed::exhaustive::B=0.2",
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 12671.267052303298,
+      "event_count": 8,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_windowed::exhaustive::B=0.5",
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 11992.641608078238,
+      "event_count": 16,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_windowed::exhaustive::B=1.0",
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 11914.904521090488,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_windowed::published_grid::B=0.1",
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 12735.850550394163,
+      "event_count": 5,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_windowed::published_grid::B=0.2",
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 12671.391730871042,
+      "event_count": 8,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    },
+    {
+      "cell": "wadi_windowed::published_grid::B=0.5",
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 11992.70394736211,
+      "event_count": 16,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": false,
+        "suppression": false
+      }
+    },
+    {
+      "cell": "wadi_windowed::published_grid::B=1.0",
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 11914.813387068178,
+      "event_count": 14,
+      "matches_attack_events": {
+        "tr": true,
+        "coalesce": true,
+        "suppression": true
+      }
+    }
+  ]
+}

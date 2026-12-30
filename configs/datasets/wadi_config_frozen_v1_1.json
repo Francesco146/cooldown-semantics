@@ -1,0 +1,258 @@
+{
+  "version": "v1.1",
+  "frozen_utc": "2026-10-05",
+  "document": "WADI validation configuration \u2014 frozen before any WADI score was computed",
+  "dataset": {
+    "name": "WADI, 14 days of normal operation",
+    "provenance": "supplied by the authors from the iTrust/SUTD SharePoint dataset folder (Datasets/WaDi); not independently verified against a published checksum, so it is not described here as an official distribution",
+    "zip": {
+      "file": "wadi.zip",
+      "sha256": "324d4db4b8d03d694c44da44fc9e06f5d28a8cba1717122e6ebd7bbc4bed1f6e",
+      "size_bytes": 44583460,
+      "integrity": "valid zip container, CRC check passed on all members"
+    },
+    "csv": {
+      "file": "WADI_14days.csv",
+      "sha256": "a275bf4f6464d2ea12aa58050d878ed9ac99bbbc084b16d0a6ddfe1c32d052d9",
+      "size_bytes": 777536658
+    },
+    "metadata_rows": [
+      "Created: 10/9/2017 6:05:57.359 PM Malay Peninsula Standard Time",
+      "Number of rows: 1.2096E+6",
+      "Interpolation interval: 1 seconds",
+      "(blank)"
+    ],
+    "header_row_index": 5,
+    "samples": 1209601,
+    "one_second_intervals": 1209600,
+    "columns": 130,
+    "signal_columns": 127,
+    "column_name_canonicalisation": "each header is the SCADA tag path \\\\WIN-25J4RO10SBF\\LOG_DATA\\SUTD_WADI\\LOG_DATA\\<TAG>; the tag is taken as the text after the final backslash, then stripped",
+    "row_column": "strictly consecutive, 1..1209601, no duplicates",
+    "timestamps": {
+      "all_parsed": true,
+      "span": [
+        "2017-09-25 18:00:00",
+        "2017-10-09 18:00:00"
+      ],
+      "span_hours": 336.0,
+      "unique_inter_sample_gap_ms": [
+        1000
+      ]
+    },
+    "attack_file": "not used; RQ1-RQ4 are calibration-side and use nominal data only"
+  },
+  "preprocessing": {
+    "startup_discard_h": 0,
+    "startup_rationale": "no dataset-specific evidence that the record begins at plant startup; the six-hour discard used on SWaT is deliberately not inherited",
+    "split": {
+      "method": "chronological, no shuffle, all data retained",
+      "fit_samples": 604800,
+      "fit_hours": 168.0,
+      "calibration_samples": 604801,
+      "calibration_hours": 168.0003,
+      "duration_convention": "(last timestamp - first timestamp) + one sampling period"
+    },
+    "features": {
+      "selection_rule": "continuous process variables only: headers ending in _PV",
+      "excluded_suffixes": [
+        "CO",
+        "SP",
+        "STATUS",
+        "AL",
+        "AH",
+        "SPEED",
+        "FLOW",
+        "PRESSURE",
+        "LOG"
+      ],
+      "candidates": 44,
+      "exclusion_criterion": "exclude a channel if 1.4826*MAD_fit <= 1e-8, i.e. when the data-derived scale does not exceed the numerical stabilizer already present in the robust-z formula; this is not a new threshold",
+      "excluded": [
+        "2_FIT_001_PV",
+        "2_FIT_003_PV",
+        "2A_AIT_002_PV",
+        "3_AIT_001_PV",
+        "3_AIT_002_PV"
+      ],
+      "retained": [
+        "1_AIT_001_PV",
+        "1_AIT_002_PV",
+        "1_AIT_003_PV",
+        "1_AIT_004_PV",
+        "1_AIT_005_PV",
+        "1_FIT_001_PV",
+        "1_LT_001_PV",
+        "2_DPIT_001_PV",
+        "2_FIC_101_PV",
+        "2_FIC_201_PV",
+        "2_FIC_301_PV",
+        "2_FIC_401_PV",
+        "2_FIC_501_PV",
+        "2_FIC_601_PV",
+        "2_FIT_002_PV",
+        "2_FQ_101_PV",
+        "2_FQ_201_PV",
+        "2_FQ_301_PV",
+        "2_FQ_401_PV",
+        "2_FQ_501_PV",
+        "2_FQ_601_PV",
+        "2_LT_001_PV",
+        "2_LT_002_PV",
+        "2_PIC_003_PV",
+        "2_PIT_001_PV",
+        "2_PIT_002_PV",
+        "2_PIT_003_PV",
+        "2A_AIT_001_PV",
+        "2A_AIT_003_PV",
+        "2A_AIT_004_PV",
+        "2B_AIT_001_PV",
+        "2B_AIT_002_PV",
+        "2B_AIT_003_PV",
+        "2B_AIT_004_PV",
+        "3_AIT_003_PV",
+        "3_AIT_004_PV",
+        "3_AIT_005_PV",
+        "3_FIT_001_PV",
+        "3_LT_001_PV"
+      ],
+      "n_features": 39,
+      "observed_gap_at_criterion": {
+        "largest_excluded_scale": 3.282342965999999e-41,
+        "smallest_retained_scale": 0.00016040249399999995
+      }
+    },
+    "missing": {
+      "observed": {
+        "channels_with_missing": 5,
+        "max_fraction": 1.7e-05
+      },
+      "policy": "forward-fill applied independently within fit and within calibration; never propagated across the partition boundary",
+      "leading_nan_prefixes": "none present in either partition; no backfill required"
+    },
+    "scaling": {
+      "type": "robust z",
+      "formula": "(x - median)/(1.4826*MAD + 1e-8)",
+      "statistics_source": "fit partition only",
+      "clipping": "none"
+    }
+  },
+  "streams": {
+    "primary": {
+      "name": "pointwise Max-Z",
+      "resolution": "1 Hz",
+      "score": "s_t = max_i |z_{i,t}|",
+      "rate_denominator": "physical hours; one sample = 1 s"
+    },
+    "secondary_A": {
+      "name": "windowed Max-Z",
+      "window": 64,
+      "stride": 8,
+      "timestamp_convention": "score assigned to the window END sample",
+      "rate_denominator": "(last - first score timestamp) + one stride (8 s), in hours",
+      "caveat": "applying (2,5,2,10) to a stride-8 stream is NOT temporally equivalent to the published 1 Hz eventization; this is a cross-resolution robustness run"
+    },
+    "secondary_C": {
+      "name": "PCA-SPE-corr",
+      "resolution": "1 Hz",
+      "input": "the retained _PV channels, centred and scaled to unit variance on the fit partition only (PCA stage)",
+      "variance_retained": 0.95,
+      "score_formula": "SPE_t = || z_t - zhat_t ||_2^2"
+    },
+    "not_replicated": "the robust-z PCA-SPE diagnostic arm from SWaT is not carried over; it existed to document AMENDMENT-005 and has no role here"
+  },
+  "analysis_semantics_inherited_unchanged": {
+    "thresholding": "y_t = 1[s_t >= tau]",
+    "eventization": {
+      "order": "thresholding -> dilation -> merge -> minimum length -> cooldown",
+      "d": 2,
+      "g": 5,
+      "m": 2,
+      "c": 10,
+      "units": "samples"
+    },
+    "duty": {
+      "Duty_post": "fraction of calibration indices covered by the eventized intervals; used by the duty cap",
+      "O_raw": "diagnostic only"
+    },
+    "feasibility_modes": {
+      "event_budget_only": "FAE <= B",
+      "full_protocol": "FAE <= B AND Duty_post <= 0.25"
+    },
+    "event_budgets_per_hour": [
+      0.1,
+      0.2,
+      0.5,
+      1.0
+    ],
+    "duty_cap": 0.25,
+    "attainable_set": "the distinct calibration scores plus one above the maximum (K+1 states)",
+    "grid_to_operating_point_mapping": "searchsorted(u, tau_q, side='left'); snapping a quantile threshold to the nearest observed score is forbidden, since quantiles computed with method='linear' are generally interpolated values rather than observed scores",
+    "candidate_grids": [
+      {
+        "M": 5000,
+        "q_min": 0.05,
+        "q_max": 0.9999
+      },
+      {
+        "M": 1000,
+        "q_min": 0.05,
+        "q_max": 0.9999
+      },
+      {
+        "M": 100,
+        "q_min": 0.05,
+        "q_max": 0.9999
+      },
+      {
+        "M": 5000,
+        "q_min": 0.0,
+        "q_max": 0.9999
+      }
+    ],
+    "quantile_implementation": {
+      "function": "numpy.quantile",
+      "method": "linear",
+      "numpy_version": "2.4.4",
+      "python_version": "3.12.3",
+      "deduplicate_thresholds": true
+    },
+    "full_protocol_component_counting": "connected components of the intersection, recomputed from scratch",
+    "quantile_construction": "q_values = numpy.linspace(q_min, q_max, M); thresholds = numpy.quantile(calibration_scores, q_values, method='linear'), then deduplicated",
+    "quantile_source": "the calibration score stream only; never the fit partition and never the combined series",
+    "selection_rule": "lowest threshold in the feasible candidate set of the stated feasibility mode (event_budget_only or full_protocol)",
+    "operating_point_equivalence": {
+      "canonical": "tau1 ~ tau2 iff the raw thresholded mask A_tau is identical; this is the ordered structure the analysis is about",
+      "operational": "eventized equivalence P(A_tau1) = P(A_tau2) may be recorded separately but is never used to deduplicate the canonical ordered set"
+    }
+  },
+  "research_questions": [
+    "RQ1 non-monotonicity of E(tau)",
+    "RQ2 components of F_B",
+    "RQ3 published-grid coverage and selection",
+    "RQ4 effect of the duty cap"
+  ],
+  "rq5": "not part of the WADI replication",
+  "code": {
+    "attainable.py": "09b7f5d1a69e757e56865acba5b533cb05ee4a2a799d30eae24f9d5b04023943",
+    "fastsweep.py": "23279713d38bd76aefcb85f50fc0b181dde4f93d050cbf2c08d4e403751c9bc5"
+  },
+  "reading_order": "RQ1 -> RQ2 -> RQ3 -> RQ4, with the interpretation of each fixed before the next is opened",
+  "frozen_decisions_not_to_be_changed_after_the_run": [
+    "no warm-up",
+    "604800/604801 chronological split",
+    "the 39-feature set",
+    "the three stream definitions",
+    "budgets",
+    "duty cap",
+    "candidate grids",
+    "eventization parameters",
+    "forward-fill missing policy"
+  ],
+  "supersedes": {
+    "version": "v1",
+    "sha256": "5d694660e7ca9dac1ac06787f304ad8a16e3e7025698473319ccffd11a5a6917",
+    "status": "pre-score clarification, not an empirical amendment",
+    "note": "Pre-score clarification only: q_max, exact quantile-vector construction, calibration-only quantile source, canonical raw-state equivalence, and the lowest-feasible selection rule were made explicit before any WADI score or RQ outcome was computed or inspected. No preprocessing or analysis choice changed."
+  }
+}

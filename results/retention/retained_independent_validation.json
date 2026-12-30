@@ -1,0 +1,174 @@
+{
+ "schema": "RETAINED_VALIDATION/1",
+ "records_checked": 2434,
+ "errors": [],
+ "counts": {
+  "records_by_width_policy": {
+   "w6:coal": 611,
+   "w6:tr": 606,
+   "w10:coal": 611,
+   "w10:tr": 606
+  },
+  "pointwise_pairs": 1890,
+  "pointwise_score_native_mismatches": 0,
+  "tr_c10_complete_score": 426,
+  "tr_c10_complete_native": 440,
+  "tr_c6_complete_score": 606,
+  "tr_c6_complete_native": 606,
+  "coal_complete_both": true,
+  "suppression": {
+   "10": {
+    "detected_overlap_pairs": 850,
+    "vacuous_full_support_pairs": 567,
+    "perturbable_pairs": 283,
+    "certificate_status": "no established non-vacuous arbitrary-addition coverage certificate (c > g)",
+    "guaranteed_retained_fraction": null,
+    "note": "Absence of an established certificate is not evidence of actual coverage loss; vacuous full-support pairs are reported separately and carry no robustness evidence."
+   },
+   "6": {
+    "detected_overlap_pairs": 779,
+    "vacuous_full_support_pairs": 406,
+    "perturbable_pairs": 373,
+    "certificate_status": "no established non-vacuous arbitrary-addition coverage certificate (c > g)",
+    "guaranteed_retained_fraction": null,
+    "note": "Absence of an established certificate is not evidence of actual coverage loss; vacuous full-support pairs are reported separately and carry no robustness evidence."
+   }
+  }
+ },
+ "independent_recomputation": {
+  "scope": "all TR records (both widths)",
+  "records_recomputed": 1212,
+  "mismatch_counts": {},
+  "examples": [],
+  "passed": true
+ },
+ "coalescing_monotonicity": {
+  "benchmark_records_all_complete": true,
+  "direct_single_addition_checks": 400,
+  "violations": 0,
+  "passed": true
+ },
+ "native_double_counting_check": {
+  "method": "integer endpoint sweep counts distinct native samples; overlapping windows merge",
+  "windowed_records": 544,
+  "note": "All recomputed native values above use the sweep-line union count, not per-window sums."
+ },
+ "passed": true,
+ "finite_budget_pointwise_check": {
+  "purpose": "verify pointwise (not median) comparison of TR suffix certificate vs finite-budget bound",
+  "rows": [
+   {
+    "width": "10",
+    "policy": "tr",
+    "lambda": 4,
+    "budget_b": 1,
+    "n_pairs": 606,
+    "median_finite_bound": 0.9857651245551602,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 62,
+    "n_equal": 112,
+    "n_suffix_strictly_stronger": 432
+   },
+   {
+    "width": "10",
+    "policy": "tr",
+    "lambda": 4,
+    "budget_b": 2,
+    "n_pairs": 606,
+    "median_finite_bound": 0.9715302491103203,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 42,
+    "n_equal": 20,
+    "n_suffix_strictly_stronger": 544
+   },
+   {
+    "width": "10",
+    "policy": "tr",
+    "lambda": 4,
+    "budget_b": 4,
+    "n_pairs": 606,
+    "median_finite_bound": 0.9430604982206405,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 25,
+    "n_equal": 3,
+    "n_suffix_strictly_stronger": 578
+   },
+   {
+    "width": "10",
+    "policy": "tr",
+    "lambda": 4,
+    "budget_b": 10,
+    "n_pairs": 606,
+    "median_finite_bound": 0.8576512455516014,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 3,
+    "n_equal": 0,
+    "n_suffix_strictly_stronger": 603
+   },
+   {
+    "width": "6",
+    "policy": "tr",
+    "lambda": 0,
+    "budget_b": 1,
+    "n_pairs": 606,
+    "median_finite_bound": 1.0,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 0,
+    "n_equal": 606,
+    "n_suffix_strictly_stronger": 0
+   },
+   {
+    "width": "6",
+    "policy": "tr",
+    "lambda": 0,
+    "budget_b": 2,
+    "n_pairs": 606,
+    "median_finite_bound": 1.0,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 0,
+    "n_equal": 606,
+    "n_suffix_strictly_stronger": 0
+   },
+   {
+    "width": "6",
+    "policy": "tr",
+    "lambda": 0,
+    "budget_b": 4,
+    "n_pairs": 606,
+    "median_finite_bound": 1.0,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 0,
+    "n_equal": 606,
+    "n_suffix_strictly_stronger": 0
+   },
+   {
+    "width": "6",
+    "policy": "tr",
+    "lambda": 0,
+    "budget_b": 10,
+    "n_pairs": 606,
+    "median_finite_bound": 1.0,
+    "median_suffix_certificate": 1.0,
+    "median_combined_max": 1.0,
+    "n_finite_strictly_stronger": 0,
+    "n_equal": 606,
+    "n_suffix_strictly_stronger": 0
+   }
+  ],
+  "expected_counts_c10": {
+   "1": 62,
+   "2": 42,
+   "4": 25,
+   "10": 3
+  },
+  "matches_expected": true,
+  "combined_rule": "max(suffix f_score, finite bound max(0,r-b*lambda)/r)"
+ }
+}

@@ -1,0 +1,497 @@
+{
+  "crossed": {
+    "10": {
+      "csv_mismatches": 0,
+      "mismatch_sample": [],
+      "aggregates": {
+        "diagonal": {
+          "tr": {
+            "overlap": 606,
+            "strict": 156,
+            "near30": 606
+          },
+          "coal": {
+            "overlap": 611,
+            "strict": 142,
+            "near30": 611
+          },
+          "supp": {
+            "overlap": 850,
+            "strict": 73,
+            "near30": 850
+          }
+        },
+        "at_tr_threshold": {
+          "tr": {
+            "overlap": 606,
+            "strict": 156,
+            "near30": 606
+          },
+          "coal": {
+            "overlap": 606,
+            "strict": 150,
+            "near30": 606
+          },
+          "supp": {
+            "overlap": 492,
+            "strict": 151,
+            "near30": 492
+          }
+        }
+      },
+      "supp_nominal_feasible_at_tr_stored": {
+        "0.1": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.2": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.5": {
+          "total": 12,
+          "feasible": 12
+        },
+        "1.0": {
+          "total": 12,
+          "feasible": 12
+        }
+      },
+      "supp_nominal_feasible_at_tr_fresh": {
+        "0.1": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.2": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.5": {
+          "total": 12,
+          "feasible": 12
+        },
+        "1.0": {
+          "total": 12,
+          "feasible": 12
+        }
+      },
+      "c10_misses_by_stream": {
+        "swat_pca_spe_corr": 112,
+        "swat_windowed": 2
+      },
+      "c10_miss_settings": [
+        {
+          "setting": [
+            "swat_pca_spe_corr",
+            "exhaustive",
+            0.1
+          ],
+          "misses": 22,
+          "supp_threshold": 0.1295446280265088,
+          "tr_threshold": 13.141177812690486,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_pca_spe_corr",
+            "exhaustive",
+            0.2
+          ],
+          "misses": 22,
+          "supp_threshold": 0.1295446280265088,
+          "tr_threshold": 11.600692929194214,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_pca_spe_corr",
+            "exhaustive",
+            0.5
+          ],
+          "misses": 22,
+          "supp_threshold": 0.1295446280265088,
+          "tr_threshold": 10.645795507049574,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_pca_spe_corr",
+            "exhaustive",
+            1.0
+          ],
+          "misses": 23,
+          "supp_threshold": 0.1295446280265088,
+          "tr_threshold": 9.785063879026225,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_pca_spe_corr",
+            "published_grid",
+            1.0
+          ],
+          "misses": 23,
+          "supp_threshold": 8.938475029450892,
+          "tr_threshold": 9.79479240995809,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_windowed",
+            "exhaustive",
+            1.0
+          ],
+          "misses": 1,
+          "supp_threshold": 3.170972941736292,
+          "tr_threshold": 399.2567417523029,
+          "supp_threshold_lower": true
+        },
+        {
+          "setting": [
+            "swat_windowed",
+            "published_grid",
+            1.0
+          ],
+          "misses": 1,
+          "supp_threshold": 3.453620570608386,
+          "tr_threshold": 410.41370813231055,
+          "supp_threshold_lower": true
+        }
+      ]
+    },
+    "6": {
+      "csv_mismatches": 0,
+      "mismatch_sample": [],
+      "aggregates": {
+        "diagonal": {
+          "tr": {
+            "overlap": 606,
+            "strict": 156,
+            "near30": 606
+          },
+          "coal": {
+            "overlap": 611,
+            "strict": 155,
+            "near30": 611
+          },
+          "supp": {
+            "overlap": 779,
+            "strict": 99,
+            "near30": 780
+          }
+        },
+        "at_tr_threshold": {
+          "tr": {
+            "overlap": 606,
+            "strict": 156,
+            "near30": 606
+          },
+          "coal": {
+            "overlap": 606,
+            "strict": 156,
+            "near30": 606
+          },
+          "supp": {
+            "overlap": 562,
+            "strict": 156,
+            "near30": 562
+          }
+        }
+      },
+      "supp_nominal_feasible_at_tr_stored": {
+        "0.1": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.2": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.5": {
+          "total": 12,
+          "feasible": 12
+        },
+        "1.0": {
+          "total": 12,
+          "feasible": 12
+        }
+      },
+      "supp_nominal_feasible_at_tr_fresh": {
+        "0.1": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.2": {
+          "total": 12,
+          "feasible": 12
+        },
+        "0.5": {
+          "total": 12,
+          "feasible": 12
+        },
+        "1.0": {
+          "total": 12,
+          "feasible": 12
+        }
+      }
+    }
+  },
+  "equal_selected_threshold": {
+    "10": {
+      "settings_all_three_equal": 18,
+      "settings": [
+        [
+          "swat_pca_spe_corr",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.2
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.5
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          1.0
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.2
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.5
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.2
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.5
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.2
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.5
+        ],
+        [
+          "wadi_windowed",
+          "exhaustive",
+          0.1
+        ],
+        [
+          "wadi_windowed",
+          "exhaustive",
+          0.2
+        ],
+        [
+          "wadi_windowed",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_windowed",
+          "published_grid",
+          0.2
+        ]
+      ],
+      "detection_sets_equal_all_policies": {
+        "overlap": true,
+        "strict": true,
+        "near30": true
+      },
+      "overlap_detections_in_these_settings": 159,
+      "suppression_vulnerable_episode_settings": 120,
+      "tr_vulnerable_episode_settings": 0
+    },
+    "6": {
+      "settings_all_three_equal": 28,
+      "settings": [
+        [
+          "swat_pca_spe_corr",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_pca_spe_corr",
+          "published_grid",
+          0.5
+        ],
+        [
+          "swat_pointwise",
+          "exhaustive",
+          0.1
+        ],
+        [
+          "swat_pointwise",
+          "exhaustive",
+          0.2
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.2
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          0.5
+        ],
+        [
+          "swat_pointwise",
+          "published_grid",
+          1.0
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.1
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.2
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          0.5
+        ],
+        [
+          "swat_windowed",
+          "published_grid",
+          1.0
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.2
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          0.5
+        ],
+        [
+          "wadi_pca_spe_corr",
+          "published_grid",
+          1.0
+        ],
+        [
+          "wadi_pointwise",
+          "exhaustive",
+          0.1
+        ],
+        [
+          "wadi_pointwise",
+          "exhaustive",
+          0.2
+        ],
+        [
+          "wadi_pointwise",
+          "exhaustive",
+          0.5
+        ],
+        [
+          "wadi_pointwise",
+          "exhaustive",
+          1.0
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.2
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          0.5
+        ],
+        [
+          "wadi_pointwise",
+          "published_grid",
+          1.0
+        ],
+        [
+          "wadi_windowed",
+          "exhaustive",
+          0.1
+        ],
+        [
+          "wadi_windowed",
+          "exhaustive",
+          0.2
+        ],
+        [
+          "wadi_windowed",
+          "published_grid",
+          0.1
+        ],
+        [
+          "wadi_windowed",
+          "published_grid",
+          0.2
+        ]
+      ],
+      "detection_sets_equal_all_policies": {
+        "overlap": true,
+        "strict": true,
+        "near30": true
+      },
+      "overlap_detections_in_these_settings": 279,
+      "suppression_vulnerable_episode_settings": 198,
+      "tr_vulnerable_episode_settings": 0
+    }
+  }
+}

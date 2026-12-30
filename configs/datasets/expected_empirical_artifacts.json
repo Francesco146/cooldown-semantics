@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-13T16:55:00Z",
+  "purpose": "P3B recovery contract for the six real SWaT/WADI score streams required by P3A.",
+  "status": {
+    "score_arrays": "missing_after_library_and_recovery_package_audit",
+    "attack_label_arrays": "reconstructed_from_frozen_episode_tables",
+    "frozen_configs": "recovered_and_hash_verified",
+    "rq5_manifests_and_results": "recovered",
+    "historical_meta_and_outcome_json": "missing"
+  },
+  "canonical_note": "Canonical paths below are the P3A intake names. Historical RQ5 records spell only the attack wildcard forms swat_attack_*.npy and wadi_attack_*.npy; do not reject a candidate solely for a different basename. Verify content.",
+  "hash_note": "RQ5 manifests expose 32-hex SHA-256 prefixes. The SWaT config exposes full hashes in a separate score_streams block whose prefixes differ from the RQ5 manifest digests. The verifier tests both .npy file bytes and raw contiguous array bytes against the manifest prefix and reports the config hash separately; it never fuses the two hash namespaces.",
+  "streams": [
+    {
+      "stream_id": "swat_pointwise",
+      "dataset": "SWaT",
+      "kind": "pointwise Max-Z",
+      "nominal_file": "arrays/swat_nominal_pointwise.npy",
+      "attack_file": "arrays/swat_attack_pointwise.npy",
+      "labels_file": "arrays/swat_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 1,
+      "window_width": 1,
+      "nominal": {
+        "length": 236700,
+        "distinct": 6622,
+        "manifest_sha256_prefix": "9b3fd7864a6a5b35c751077db5f5155c",
+        "config_score_stream_sha256": "e4d58cd17c276a663a13f5d9694e6a98856daa3b3e86066cc74eaf3db90d1846"
+      },
+      "attack": {
+        "length": 449919,
+        "distinct": 11696,
+        "hours": 124.9775,
+        "manifest_sha256_prefix": "a82fd2f67c1f629113c30d006afed64a"
+      }
+    },
+    {
+      "stream_id": "swat_windowed",
+      "dataset": "SWaT",
+      "kind": "windowed Max-Z",
+      "nominal_file": "arrays/swat_nominal_windowed.npy",
+      "attack_file": "arrays/swat_attack_windowed.npy",
+      "labels_file": "arrays/swat_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 8,
+      "window_width": 64,
+      "nominal": {
+        "length": 29580,
+        "distinct": 1566,
+        "manifest_sha256_prefix": "224ca982452baf7b3b72219911eddd83",
+        "config_score_stream_sha256": "5745d68611470bbddbf2e7c70e2a09962ed91bd5f6eb422a3b2e0b37b6d0a90c"
+      },
+      "attack": {
+        "length": 56232,
+        "distinct": 2658,
+        "hours": 124.96,
+        "manifest_sha256_prefix": "58bf12dde8b590d6497acff7c2ba0461"
+      }
+    },
+    {
+      "stream_id": "swat_pca_spe_corr",
+      "dataset": "SWaT",
+      "kind": "pointwise PCA-SPE-corr",
+      "nominal_file": "arrays/swat_nominal_pca_spe_corr.npy",
+      "attack_file": "arrays/swat_attack_pca_spe_corr.npy",
+      "labels_file": "arrays/swat_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 1,
+      "window_width": 1,
+      "nominal": {
+        "length": 236700,
+        "distinct": 231989,
+        "manifest_sha256_prefix": "a0cdd24173faed061787fe77c0e0a6f3",
+        "config_score_stream_sha256": "4479e54174a126b6355502c48fe409541f1abb8bca50a2315e859b6a6abbbc9a"
+      },
+      "attack": {
+        "length": 449919,
+        "distinct": 441796,
+        "hours": 124.9775,
+        "manifest_sha256_prefix": "aa9e979b3ce558159cd0d79ac0499f8f"
+      }
+    },
+    {
+      "stream_id": "wadi_pointwise",
+      "dataset": "WADI",
+      "kind": "pointwise Max-Z",
+      "nominal_file": "arrays/wadi_nominal_pointwise.npy",
+      "attack_file": "arrays/wadi_attack_pointwise.npy",
+      "labels_file": "arrays/wadi_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 1,
+      "window_width": 1,
+      "nominal": {
+        "length": 604801,
+        "distinct": 69645,
+        "manifest_sha256_prefix": "8f33d6841b37602a7fde0cd1712ad4fe"
+      },
+      "attack": {
+        "length": 172801,
+        "distinct": 14424,
+        "hours": 48.0003,
+        "manifest_sha256_prefix": "ee99835ce976234e5bdb580b2058936f"
+      }
+    },
+    {
+      "stream_id": "wadi_windowed",
+      "dataset": "WADI",
+      "kind": "windowed Max-Z",
+      "nominal_file": "arrays/wadi_nominal_windowed.npy",
+      "attack_file": "arrays/wadi_attack_windowed.npy",
+      "labels_file": "arrays/wadi_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 8,
+      "window_width": 64,
+      "nominal": {
+        "length": 75593,
+        "distinct": 18810,
+        "manifest_sha256_prefix": "eb163b5af37af4105dcb823d52236395"
+      },
+      "attack": {
+        "length": 21593,
+        "distinct": 4574,
+        "hours": 47.9844,
+        "manifest_sha256_prefix": "2c9f1e2166b68ef0d4b684020e49ab44"
+      }
+    },
+    {
+      "stream_id": "wadi_pca_spe_corr",
+      "dataset": "WADI",
+      "kind": "pointwise PCA-SPE-corr",
+      "nominal_file": "arrays/wadi_nominal_pca_spe_corr.npy",
+      "attack_file": "arrays/wadi_attack_pca_spe_corr.npy",
+      "labels_file": "arrays/wadi_attack_labels.npy",
+      "sample_rate_hz": 1,
+      "stride": 1,
+      "window_width": 1,
+      "nominal": {
+        "length": 604801,
+        "distinct": 157327,
+        "manifest_sha256_prefix": "35ce1182f3b0204e38b29ebc8cf8e279"
+      },
+      "attack": {
+        "length": 172801,
+        "distinct": 45467,
+        "hours": 48.0003,
+        "manifest_sha256_prefix": "209f545b7e81fc59056dc348d9c323fd"
+      }
+    }
+  ],
+  "labels": {
+    "swat": {
+      "file": "arrays/swat_attack_labels.npy",
+      "length": 449919,
+      "positive_samples": 54621,
+      "episodes": 35,
+      "episode_list_sha256": "ba08c881b661825d0548696200c7d9f955d9cb6653f59cb1276d1c622707b07a",
+      "origin": "reconstructed from inclusive intervals in RQ5-MANIFEST-SWAT_2026-10-10-2.md"
+    },
+    "wadi": {
+      "file": "arrays/wadi_attack_labels.npy",
+      "length": 172801,
+      "positive_samples": 9977,
+      "episodes": 14,
+      "episode_list_sha256": "7c487351c12ea0a969ff48e3e834b8222f10745686cc3c3eb806e877b210efbc",
+      "origin": "reconstructed from inclusive intervals in RQ5-MANIFEST-WADI_2026-10-10.md"
+    }
+  },
+  "source_datasets": {
+    "swat_normal": {
+      "file": "SWaT_Dataset_Normal_v1.xlsx",
+      "size_bytes": 130566907,
+      "sha256": "fb7bb0a9c10f86ad29d8f2ae4fd09284e7db70c76350f5b2afcca58d9ace6c49"
+    },
+    "swat_attack": {
+      "file": "SWaT_Dataset_Attack_v0.xlsx",
+      "size_bytes": 116016616,
+      "sha256": "6cc72c24425453879bac1565cae4c6f35ad585a578510ab2a27b325d1bac2e8d"
+    },
+    "swat_attack_converted": {
+      "file": "swat_attack.csv",
+      "sha256": "4f2c5702ae6d79c5da16830d6a13c51d7735c506d5a7645363de3668fc8f76b1"
+    },
+    "wadi_normal": {
+      "file": "WADI_14days.csv",
+      "size_bytes": 777536658,
+      "sha256": "a275bf4f6464d2ea12aa58050d878ed9ac99bbbc084b16d0a6ddfe1c32d052d9"
+    },
+    "wadi_attack": {
+      "file": "WADI_attackdataLABLE.csv",
+      "size_bytes": 109308247,
+      "sha256": "7c5877b21b8a5b4904e9feb00b1ef184932a6b8b12b3c46ee7d08ec2d3094aa2"
+    },
+    "wadi_normal_archive": {
+      "file": "wadi.zip",
+      "size_bytes": 44583460,
+      "sha256": "324d4db4b8d03d694c44da44fc9e06f5d28a8cba1717122e6ebd7bbc4bed1f6e"
+    }
+  },
+  "frozen_configs": {
+    "swat": {
+      "file": "sources/swat_config_frozen_v7.json",
+      "sha256": "f14287074bef3303ac89029449c0bfc4314197dea60e0859d39413d1b0132fbf"
+    },
+    "wadi": {
+      "file": "sources/wadi_config_frozen_v1_1.json",
+      "sha256": "b81aa92aea5c159191a24b0c3e1d617ce10c6dd57308e7e4364316b7e3a5e856"
+    }
+  },
+  "missing_historical_support": [
+    "swat_attack_streams_meta.json",
+    "wadi_attack_streams_meta.json",
+    "swat_episodes.json",
+    "wadi_episodes.json",
+    "rq5_outcomes_swat.json",
+    "rq5_outcomes.json",
+    "wadi_regress.json",
+    "swat_step1_episodes.py",
+    "swat_step2_attack_streams.py",
+    "swat_step3_manifest.py",
+    "outcomes_gen.py",
+    "step1_episodes.py",
+    "step2_attack_streams.py",
+    "step3_manifest.py",
+    "step5_outcomes.py"
+  ],
+  "excluded_candidates": [
+    {
+      "file": "test2_windows.npz",
+      "reason": "4-D window tensors for two control loops; README explicitly says no scores or detector checkpoints; not SWaT/WADI RQ5."
+    },
+    {
+      "file": "corrected_evaluation_run_2026-09-30-4.zip",
+      "reason": "Earlier test1 CAE/Max-Z experiment with 25 model arms; predates the frozen SWaT/WADI pipelines and does not contain the six P3A streams."
+    },
+    {
+      "file": "P3A demo/inputs/demo_*.npy",
+      "reason": "Synthetic dry-run inputs, explicitly non-evidentiary."
+    }
+  ]
+}
+

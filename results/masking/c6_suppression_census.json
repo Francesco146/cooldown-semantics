@@ -1,0 +1,4600 @@
+{
+  "params": {
+    "d": 2,
+    "g": 5,
+    "m": 2,
+    "c": 6
+  },
+  "elapsed_seconds": 807.57,
+  "results": [
+    {
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 18328.04388332296,
+      "candidate_support_size": 109,
+      "support_density": 0.00024226583007163512,
+      "baseline_alarm_count": 14,
+      "baseline_duty": 0.00038673627919692214,
+      "baseline_longest_fraction": 5.77881796501148e-05,
+      "admissible_additions": 449810,
+      "evaluated_additions": 449810,
+      "changed_alarm_additions": 449787,
+      "coverage_changing_additions": 449787,
+      "max_score_loss": 26,
+      "max_native_loss": 26,
+      "max_labelled_loss": 13,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 2,
+        "strict": 2,
+        "near30": 2
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          14,
+          21
+        ],
+        "strict": [
+          14,
+          21
+        ],
+        "near30": [
+          14,
+          21
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 2,
+        "strict": 2,
+        "near30": 2
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 30.14,
+      "baseline_duty_score_index": 0.00038673627919692214,
+      "baseline_longest_fraction_score_index": 5.77881796501148e-05,
+      "baseline_duty_native": 0.00038673627919692214,
+      "baseline_longest_fraction_native": 5.77881796501148e-05
+    },
+    {
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 18321.29714167833,
+      "candidate_support_size": 156,
+      "support_density": 0.00034672907790068877,
+      "baseline_alarm_count": 23,
+      "baseline_duty": 0.0005934401525607943,
+      "baseline_longest_fraction": 5.77881796501148e-05,
+      "admissible_additions": 449763,
+      "evaluated_additions": 449763,
+      "changed_alarm_additions": 449721,
+      "coverage_changing_additions": 449721,
+      "max_score_loss": 26,
+      "max_native_loss": 26,
+      "max_labelled_loss": 16,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 3,
+        "strict": 2,
+        "near30": 3
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          14,
+          21,
+          29
+        ],
+        "strict": [
+          14,
+          21
+        ],
+        "near30": [
+          14,
+          21,
+          29
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          29
+        ],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 3,
+        "strict": 2,
+        "near30": 3
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 50.84,
+      "baseline_duty_score_index": 0.0005934401525607943,
+      "baseline_longest_fraction_score_index": 5.77881796501148e-05,
+      "baseline_duty_native": 0.0005934401525607943,
+      "baseline_longest_fraction_native": 5.77881796501148e-05
+    },
+    {
+      "stream": "swat_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 3.114446201536,
+      "candidate_support_size": 449919,
+      "support_density": 1.0,
+      "baseline_alarm_count": 1,
+      "baseline_duty": 1.0,
+      "baseline_longest_fraction": 1.0,
+      "admissible_additions": 0,
+      "evaluated_additions": 0,
+      "changed_alarm_additions": 0,
+      "coverage_changing_additions": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 35,
+        "strict": 0,
+        "near30": 35
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [],
+        "near30": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 2,
+      "setting_baseline_detected": {
+        "overlap": 70,
+        "strict": 0,
+        "near30": 70
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 0.14,
+      "baseline_duty_score_index": 1.0,
+      "baseline_longest_fraction_score_index": 1.0,
+      "baseline_duty_native": 1.0,
+      "baseline_longest_fraction_native": 1.0
+    },
+    {
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 18328.717504953627,
+      "candidate_support_size": 108,
+      "support_density": 0.00024004320777739992,
+      "baseline_alarm_count": 14,
+      "baseline_duty": 0.00038451365690268693,
+      "baseline_longest_fraction": 5.77881796501148e-05,
+      "admissible_additions": 449811,
+      "evaluated_additions": 449811,
+      "changed_alarm_additions": 449788,
+      "coverage_changing_additions": 449788,
+      "max_score_loss": 26,
+      "max_native_loss": 26,
+      "max_labelled_loss": 13,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 2,
+        "strict": 2,
+        "near30": 2
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          14,
+          21
+        ],
+        "strict": [
+          14,
+          21
+        ],
+        "near30": [
+          14,
+          21
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        },
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 2,
+      "setting_baseline_detected": {
+        "overlap": 4,
+        "strict": 4,
+        "near30": 4
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 36.51,
+      "baseline_duty_score_index": 0.00038451365690268693,
+      "baseline_longest_fraction_score_index": 5.77881796501148e-05,
+      "baseline_duty_native": 0.00038451365690268693,
+      "baseline_longest_fraction_native": 5.77881796501148e-05
+    },
+    {
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 18307.130036758394,
+      "candidate_support_size": 480,
+      "support_density": 0.0010668587012328886,
+      "baseline_alarm_count": 51,
+      "baseline_duty": 0.0015913975626723922,
+      "baseline_longest_fraction": 6.001080194434998e-05,
+      "admissible_additions": 449439,
+      "evaluated_additions": 449439,
+      "changed_alarm_additions": 449356,
+      "coverage_changing_additions": 449356,
+      "max_score_loss": 27,
+      "max_native_loss": 27,
+      "max_labelled_loss": 23,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 5,
+        "strict": 4,
+        "near30": 5
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          7,
+          14,
+          21,
+          27,
+          29
+        ],
+        "strict": [
+          7,
+          14,
+          21,
+          27
+        ],
+        "near30": [
+          7,
+          14,
+          21,
+          27,
+          29
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          29
+        ],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 5,
+        "strict": 4,
+        "near30": 5
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 96.08,
+      "baseline_duty_score_index": 0.0015913975626723922,
+      "baseline_longest_fraction_score_index": 6.001080194434998e-05,
+      "baseline_duty_native": 0.0015913975626723922,
+      "baseline_longest_fraction_native": 6.001080194434998e-05
+    },
+    {
+      "stream": "swat_pointwise",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 390.461528414096,
+      "candidate_support_size": 6617,
+      "support_density": 0.014707091720954217,
+      "baseline_alarm_count": 136,
+      "baseline_duty": 0.015916198249018156,
+      "baseline_longest_fraction": 0.000880158428517133,
+      "admissible_additions": 443302,
+      "evaluated_additions": 443302,
+      "changed_alarm_additions": 443166,
+      "coverage_changing_additions": 443166,
+      "max_score_loss": 396,
+      "max_native_loss": 396,
+      "max_labelled_loss": 374,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 8,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          13,
+          14,
+          15,
+          18,
+          21,
+          27,
+          29
+        ],
+        "strict": [
+          2,
+          7,
+          8,
+          13,
+          14,
+          18,
+          21,
+          27
+        ],
+        "near30": [
+          2,
+          7,
+          8,
+          13,
+          14,
+          15,
+          18,
+          21,
+          27,
+          29
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          15,
+          29
+        ],
+        "strict": [],
+        "near30": [
+          29
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_witness_pairs": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 8,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      },
+      "setting_witness_pairs": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 1
+      },
+      "seconds": 225.92,
+      "baseline_duty_score_index": 0.015916198249018156,
+      "baseline_longest_fraction_score_index": 0.000880158428517133,
+      "baseline_duty_native": 0.015916198249018156,
+      "baseline_longest_fraction_native": 0.000880158428517133
+    },
+    {
+      "stream": "swat_windowed",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 3.195648650262,
+      "candidate_support_size": 56232,
+      "support_density": 1.0,
+      "baseline_alarm_count": 1,
+      "baseline_duty": 1.0,
+      "baseline_longest_fraction": 1.0,
+      "admissible_additions": 0,
+      "evaluated_additions": 0,
+      "changed_alarm_additions": 0,
+      "coverage_changing_additions": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 35,
+        "strict": 0,
+        "near30": 35
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [],
+        "near30": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 4,
+      "setting_baseline_detected": {
+        "overlap": 140,
+        "strict": 0,
+        "near30": 140
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 0.01,
+      "baseline_duty_score_index": 1.0,
+      "baseline_longest_fraction_score_index": 1.0,
+      "baseline_duty_native": 0.9999844416439404,
+      "baseline_longest_fraction_native": 0.9999844416439404
+    },
+    {
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 18328.04388332296,
+      "candidate_support_size": 124,
+      "support_density": 0.002205150092474036,
+      "baseline_alarm_count": 14,
+      "baseline_duty": 0.003201024327784891,
+      "baseline_longest_fraction": 0.0002667520273154076,
+      "admissible_additions": 56108,
+      "evaluated_additions": 56108,
+      "changed_alarm_additions": 56094,
+      "coverage_changing_additions": 56094,
+      "max_score_loss": 15,
+      "max_native_loss": 168,
+      "max_labelled_loss": 152,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 2,
+        "strict": 1,
+        "near30": 2
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          14,
+          21
+        ],
+        "strict": [
+          21
+        ],
+        "near30": [
+          14,
+          21
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 2,
+        "strict": 1,
+        "near30": 2
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 3.3,
+      "baseline_duty_score_index": 0.003201024327784891,
+      "baseline_longest_fraction_score_index": 0.0002667520273154076,
+      "baseline_duty_native": 0.0049431119823790505,
+      "baseline_longest_fraction_native": 0.0003911815237853925
+    },
+    {
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 18321.29714167833,
+      "candidate_support_size": 200,
+      "support_density": 0.003556693697538768,
+      "baseline_alarm_count": 23,
+      "baseline_duty": 0.005192772798406601,
+      "baseline_longest_fraction": 0.0002667520273154076,
+      "admissible_additions": 56032,
+      "evaluated_additions": 56032,
+      "changed_alarm_additions": 56009,
+      "coverage_changing_additions": 56009,
+      "max_score_loss": 15,
+      "max_native_loss": 168,
+      "max_labelled_loss": 152,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 3,
+        "strict": 1,
+        "near30": 3
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          14,
+          21,
+          29
+        ],
+        "strict": [
+          21
+        ],
+        "near30": [
+          14,
+          21,
+          29
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          29
+        ],
+        "strict": [],
+        "near30": [
+          29
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 3,
+        "strict": 1,
+        "near30": 3
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "setting_witness_pairs": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "seconds": 4.88,
+      "baseline_duty_score_index": 0.005192772798406601,
+      "baseline_longest_fraction_score_index": 0.0002667520273154076,
+      "baseline_duty_native": 0.008054783194308308,
+      "baseline_longest_fraction_native": 0.0003911815237853925
+    },
+    {
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 18305.78279349706,
+      "candidate_support_size": 467,
+      "support_density": 0.008304879783753024,
+      "baseline_alarm_count": 51,
+      "baseline_duty": 0.011932707355242567,
+      "baseline_longest_fraction": 0.0002667520273154076,
+      "admissible_additions": 55765,
+      "evaluated_additions": 55765,
+      "changed_alarm_additions": 55714,
+      "coverage_changing_additions": 55714,
+      "max_score_loss": 15,
+      "max_native_loss": 168,
+      "max_labelled_loss": 160,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 6,
+        "strict": 4,
+        "near30": 6
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          7,
+          14,
+          18,
+          21,
+          27,
+          29
+        ],
+        "strict": [
+          7,
+          18,
+          21,
+          27
+        ],
+        "near30": [
+          7,
+          14,
+          18,
+          21,
+          27,
+          29
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 1,
+        "strict": 1,
+        "near30": 1
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          29
+        ],
+        "strict": [
+          27
+        ],
+        "near30": [
+          29
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 1,
+        "near30": 1
+      },
+      "group_witness_pairs": {
+        "overlap": 1,
+        "strict": 8,
+        "near30": 1
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 8,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 6,
+        "strict": 4,
+        "near30": 6
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 1,
+        "strict": 1,
+        "near30": 1
+      },
+      "setting_witness_pairs": {
+        "overlap": 1,
+        "strict": 8,
+        "near30": 1
+      },
+      "seconds": 9.49,
+      "baseline_duty_score_index": 0.011932707355242567,
+      "baseline_longest_fraction_score_index": 0.0002667520273154076,
+      "baseline_duty_native": 0.018278845747790158,
+      "baseline_longest_fraction_native": 0.0003911815237853925
+    },
+    {
+      "stream": "swat_windowed",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 410.413708132311,
+      "candidate_support_size": 1891,
+      "support_density": 0.03362853891022905,
+      "baseline_alarm_count": 131,
+      "baseline_duty": 0.04353393085787452,
+      "baseline_longest_fraction": 0.002116232750035567,
+      "admissible_additions": 54341,
+      "evaluated_additions": 54341,
+      "changed_alarm_additions": 54178,
+      "coverage_changing_additions": 54178,
+      "max_score_loss": 119,
+      "max_native_loss": 1000,
+      "max_labelled_loss": 926,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 14,
+        "strict": 7,
+        "near30": 14
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          5,
+          7,
+          8,
+          13,
+          14,
+          15,
+          18,
+          21,
+          27,
+          29,
+          30,
+          31,
+          35
+        ],
+        "strict": [
+          2,
+          5,
+          8,
+          13,
+          14,
+          18,
+          21
+        ],
+        "near30": [
+          2,
+          5,
+          7,
+          8,
+          13,
+          14,
+          15,
+          18,
+          21,
+          27,
+          29,
+          30,
+          31,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 6,
+        "strict": 2,
+        "near30": 6
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          15,
+          29,
+          30,
+          31,
+          35
+        ],
+        "strict": [
+          2,
+          14
+        ],
+        "near30": [
+          7,
+          15,
+          29,
+          30,
+          31,
+          35
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 1,
+        "strict": 1,
+        "near30": 1
+      },
+      "group_witness_pairs": {
+        "overlap": 7,
+        "strict": 19,
+        "near30": 7
+      },
+      "group_witness_positions": {
+        "overlap": 7,
+        "strict": 19,
+        "near30": 7
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 14,
+        "strict": 7,
+        "near30": 14
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 6,
+        "strict": 2,
+        "near30": 6
+      },
+      "setting_witness_pairs": {
+        "overlap": 7,
+        "strict": 19,
+        "near30": 7
+      },
+      "seconds": 22.8,
+      "baseline_duty_score_index": 0.04353393085787452,
+      "baseline_longest_fraction_score_index": 0.002116232750035567,
+      "baseline_duty_native": 0.05983299216081117,
+      "baseline_longest_fraction_native": 0.002240403272589066
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 0.168420252753,
+      "candidate_support_size": 449919,
+      "support_density": 1.0,
+      "baseline_alarm_count": 1,
+      "baseline_duty": 1.0,
+      "baseline_longest_fraction": 1.0,
+      "admissible_additions": 0,
+      "evaluated_additions": 0,
+      "changed_alarm_additions": 0,
+      "coverage_changing_additions": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 35,
+        "strict": 0,
+        "near30": 35
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [],
+        "near30": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 4,
+      "setting_baseline_detected": {
+        "overlap": 140,
+        "strict": 0,
+        "near30": 140
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 0.09,
+      "baseline_duty_score_index": 1.0,
+      "baseline_longest_fraction_score_index": 1.0,
+      "baseline_duty_native": 1.0,
+      "baseline_longest_fraction_native": 1.0
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 13.318524535725,
+      "candidate_support_size": 354873,
+      "support_density": 0.7887486414221226,
+      "baseline_alarm_count": 180,
+      "baseline_duty": 0.7902400209815544,
+      "baseline_longest_fraction": 0.7520798188118306,
+      "admissible_additions": 95046,
+      "evaluated_additions": 95046,
+      "changed_alarm_additions": 93746,
+      "coverage_changing_additions": 93746,
+      "max_score_loss": 338375,
+      "max_native_loss": 338375,
+      "max_labelled_loss": 47777,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 29,
+        "strict": 4,
+        "near30": 29
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [
+          6,
+          10,
+          11,
+          13
+        ],
+        "near30": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 25,
+        "strict": 0,
+        "near30": 25
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          5,
+          7,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [],
+        "near30": [
+          5,
+          7,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 22,
+        "strict": 0,
+        "near30": 22
+      },
+      "group_witness_pairs": {
+        "overlap": 25,
+        "strict": 0,
+        "near30": 25
+      },
+      "group_witness_positions": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 3
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 29,
+        "strict": 4,
+        "near30": 29
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 25,
+        "strict": 0,
+        "near30": 25
+      },
+      "setting_witness_pairs": {
+        "overlap": 25,
+        "strict": 0,
+        "near30": 25
+      },
+      "seconds": 72.0,
+      "baseline_duty_score_index": 0.7902400209815544,
+      "baseline_longest_fraction_score_index": 0.7520798188118306,
+      "baseline_duty_native": 0.7902400209815544,
+      "baseline_longest_fraction_native": 0.7520798188118306
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 11.683948747085,
+      "candidate_support_size": 369210,
+      "support_density": 0.8206143772545725,
+      "baseline_alarm_count": 697,
+      "baseline_duty": 0.07025486809847994,
+      "baseline_longest_fraction": 0.012175524927820341,
+      "admissible_additions": 80709,
+      "evaluated_additions": 80709,
+      "changed_alarm_additions": 76852,
+      "coverage_changing_additions": 76852,
+      "max_score_loss": 5478,
+      "max_native_loss": 5478,
+      "max_labelled_loss": 1685,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 11,
+        "strict": 8,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 3
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          5,
+          7,
+          8
+        ],
+        "strict": [],
+        "near30": [
+          5,
+          7,
+          8
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "group_witness_pairs": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 3
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 11,
+        "strict": 8,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 3
+      },
+      "setting_witness_pairs": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 3
+      },
+      "seconds": 115.75,
+      "baseline_duty_score_index": 0.07025486809847994,
+      "baseline_longest_fraction_score_index": 0.012175524927820341,
+      "baseline_duty_native": 0.07025486809847994,
+      "baseline_longest_fraction_native": 0.012175524927820341
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 10.66327922326,
+      "candidate_support_size": 399338,
+      "support_density": 0.8875775417352901,
+      "baseline_alarm_count": 928,
+      "baseline_duty": 0.9017156421489202,
+      "baseline_longest_fraction": 0.7700741689059586,
+      "admissible_additions": 50581,
+      "evaluated_additions": 50581,
+      "changed_alarm_additions": 42632,
+      "coverage_changing_additions": 42632,
+      "max_score_loss": 346471,
+      "max_native_loss": 346471,
+      "max_labelled_loss": 48138,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 34,
+        "strict": 9,
+        "near30": 34
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 25,
+        "strict": 1,
+        "near30": 25
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          5,
+          7,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [
+          10
+        ],
+        "near30": [
+          5,
+          7,
+          8,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 22,
+        "strict": 1,
+        "near30": 22
+      },
+      "group_witness_pairs": {
+        "overlap": 25,
+        "strict": 8,
+        "near30": 25
+      },
+      "group_witness_positions": {
+        "overlap": 3,
+        "strict": 8,
+        "near30": 3
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 34,
+        "strict": 9,
+        "near30": 34
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 25,
+        "strict": 1,
+        "near30": 25
+      },
+      "setting_witness_pairs": {
+        "overlap": 25,
+        "strict": 8,
+        "near30": 25
+      },
+      "seconds": 76.88,
+      "baseline_duty_score_index": 0.9017156421489202,
+      "baseline_longest_fraction_score_index": 0.7700741689059586,
+      "baseline_duty_native": 0.9017156421489202,
+      "baseline_longest_fraction_native": 0.7700741689059586
+    },
+    {
+      "stream": "swat_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 9.159005749236,
+      "candidate_support_size": 440849,
+      "support_density": 0.9798408157912869,
+      "baseline_alarm_count": 95,
+      "baseline_duty": 0.9823812730735977,
+      "baseline_longest_fraction": 0.7704586825628613,
+      "admissible_additions": 9070,
+      "evaluated_additions": 9070,
+      "changed_alarm_additions": 7607,
+      "coverage_changing_additions": 7607,
+      "max_score_loss": 346644,
+      "max_native_loss": 346644,
+      "max_labelled_loss": 48311,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 35,
+        "strict": 5,
+        "near30": 35
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [
+          2,
+          4,
+          6,
+          9,
+          13
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 30,
+        "strict": 1,
+        "near30": 29
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          1,
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "strict": [
+          9
+        ],
+        "near30": [
+          3,
+          5,
+          7,
+          8,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 22,
+        "strict": 1,
+        "near30": 22
+      },
+      "group_witness_pairs": {
+        "overlap": 57,
+        "strict": 10,
+        "near30": 56
+      },
+      "group_witness_positions": {
+        "overlap": 11,
+        "strict": 10,
+        "near30": 10
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 35,
+        "strict": 5,
+        "near30": 35
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 30,
+        "strict": 1,
+        "near30": 29
+      },
+      "setting_witness_pairs": {
+        "overlap": 57,
+        "strict": 10,
+        "near30": 56
+      },
+      "seconds": 1.78,
+      "baseline_duty_score_index": 0.9823812730735977,
+      "baseline_longest_fraction_score_index": 0.7704586825628613,
+      "baseline_duty_native": 0.9823812730735977,
+      "baseline_longest_fraction_native": 0.7704586825628613
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 12735.850550394163,
+      "candidate_support_size": 94506,
+      "support_density": 0.5469065572537196,
+      "baseline_alarm_count": 20,
+      "baseline_duty": 0.5476704417219808,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78295,
+      "evaluated_additions": 78295,
+      "changed_alarm_additions": 78236,
+      "coverage_changing_additions": 78236,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          2
+        ],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 4.44,
+      "baseline_duty_score_index": 0.5476704417219808,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5476704417219808,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 12680.493266316278,
+      "candidate_support_size": 94529,
+      "support_density": 0.5470396583353105,
+      "baseline_alarm_count": 22,
+      "baseline_duty": 0.5478845608532358,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78272,
+      "evaluated_additions": 78272,
+      "changed_alarm_additions": 78204,
+      "coverage_changing_additions": 78204,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 2,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          2,
+          3
+        ],
+        "near30": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 2,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 5.2,
+      "baseline_duty_score_index": 0.5478845608532358,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5478845608532358,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 12563.54476977336,
+      "candidate_support_size": 94625,
+      "support_density": 0.5475952106758641,
+      "baseline_alarm_count": 30,
+      "baseline_duty": 0.5486310843108547,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78176,
+      "evaluated_additions": 78176,
+      "changed_alarm_additions": 78100,
+      "coverage_changing_additions": 78100,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 6.16,
+      "baseline_duty_score_index": 0.5486310843108547,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5486310843108547,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 12499.647003805081,
+      "candidate_support_size": 94751,
+      "support_density": 0.5483243731228408,
+      "baseline_alarm_count": 50,
+      "baseline_duty": 0.5498232070416259,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78050,
+      "evaluated_additions": 78050,
+      "changed_alarm_additions": 77960,
+      "coverage_changing_additions": 77960,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 8.22,
+      "baseline_duty_score_index": 0.5498232070416259,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5498232070416259,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 12769.13972798154,
+      "candidate_support_size": 94501,
+      "support_density": 0.5468776222359825,
+      "baseline_alarm_count": 20,
+      "baseline_duty": 0.5476704417219808,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78300,
+      "evaluated_additions": 78300,
+      "changed_alarm_additions": 78236,
+      "coverage_changing_additions": 78236,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          2
+        ],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 3.72,
+      "baseline_duty_score_index": 0.5476704417219808,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5476704417219808,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 12695.080658742208,
+      "candidate_support_size": 94524,
+      "support_density": 0.5470107233175734,
+      "baseline_alarm_count": 23,
+      "baseline_duty": 0.5478440518284038,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78277,
+      "evaluated_additions": 78277,
+      "changed_alarm_additions": 78215,
+      "coverage_changing_additions": 78215,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 2,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          2,
+          3
+        ],
+        "near30": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 2,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 4.56,
+      "baseline_duty_score_index": 0.5478440518284038,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5478440518284038,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 12572.708644502469,
+      "candidate_support_size": 94619,
+      "support_density": 0.5475604886545795,
+      "baseline_alarm_count": 29,
+      "baseline_duty": 0.5485732142753803,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78182,
+      "evaluated_additions": 78182,
+      "changed_alarm_additions": 78107,
+      "coverage_changing_additions": 78107,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 5.22,
+      "baseline_duty_score_index": 0.5485732142753803,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5485732142753803,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pointwise",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 12508.31216426322,
+      "candidate_support_size": 94700,
+      "support_density": 0.5480292359419217,
+      "baseline_alarm_count": 41,
+      "baseline_duty": 0.5493197377329992,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 78101,
+      "evaluated_additions": 78101,
+      "changed_alarm_additions": 78018,
+      "coverage_changing_additions": 78018,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_positions": {
+        "overlap": 1,
+        "strict": 0,
+        "near30": 1
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 4,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "setting_witness_pairs": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "seconds": 7.05,
+      "baseline_duty_score_index": 0.5493197377329992,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5493197377329992,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 12735.850550394163,
+      "candidate_support_size": 11878,
+      "support_density": 0.5500856759134904,
+      "baseline_alarm_count": 5,
+      "baseline_duty": 0.5509192793961006,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 9715,
+      "evaluated_additions": 9715,
+      "changed_alarm_additions": 9711,
+      "coverage_changing_additions": 9711,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        },
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 2,
+      "setting_baseline_detected": {
+        "overlap": 18,
+        "strict": 0,
+        "near30": 18
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 18,
+        "strict": 0,
+        "near30": 18
+      },
+      "setting_witness_pairs": {
+        "overlap": 18,
+        "strict": 0,
+        "near30": 18
+      },
+      "seconds": 0.21,
+      "baseline_duty_score_index": 0.5509192793961006,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.5523579145954016,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.2,
+      "threshold": 12671.267052303298,
+      "candidate_support_size": 11905,
+      "support_density": 0.5513360811374056,
+      "baseline_alarm_count": 8,
+      "baseline_duty": 0.5527254202750892,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 9688,
+      "evaluated_additions": 9688,
+      "changed_alarm_additions": 9681,
+      "coverage_changing_additions": 9681,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3
+        ],
+        "near30": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 0.27,
+      "baseline_duty_score_index": 0.5527254202750892,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.5551356762981696,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 0.5,
+      "threshold": 11987.592126084648,
+      "candidate_support_size": 13705,
+      "support_density": 0.6346964293984162,
+      "baseline_alarm_count": 15,
+      "baseline_duty": 0.637660352892141,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 7888,
+      "evaluated_additions": 7888,
+      "changed_alarm_additions": 7868,
+      "coverage_changing_additions": 7868,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 2,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          1,
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 2,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 0.33,
+      "baseline_duty_score_index": 0.637660352892141,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.6423110977367029,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "exhaustive",
+      "budget": 1.0,
+      "threshold": 11914.468146103387,
+      "candidate_support_size": 14210,
+      "support_density": 0.6580836382160885,
+      "baseline_alarm_count": 14,
+      "baseline_duty": 0.6622979669337286,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 7383,
+      "evaluated_additions": 7383,
+      "changed_alarm_additions": 7333,
+      "coverage_changing_additions": 7333,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 2,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          1,
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 10,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 3,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        },
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 2,
+      "setting_baseline_detected": {
+        "overlap": 24,
+        "strict": 4,
+        "near30": 24
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 20,
+        "strict": 0,
+        "near30": 18
+      },
+      "setting_witness_pairs": {
+        "overlap": 20,
+        "strict": 0,
+        "near30": 18
+      },
+      "seconds": 0.34,
+      "baseline_duty_score_index": 0.6622979669337286,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.6666165126359223,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 12671.391730871042,
+      "candidate_support_size": 11905,
+      "support_density": 0.5513360811374056,
+      "baseline_alarm_count": 8,
+      "baseline_duty": 0.5527254202750892,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 9688,
+      "evaluated_additions": 9688,
+      "changed_alarm_additions": 9681,
+      "coverage_changing_additions": 9681,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3
+        ],
+        "near30": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 0.26,
+      "baseline_duty_score_index": 0.5527254202750892,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.5551356762981696,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_windowed",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 11989.77400102015,
+      "candidate_support_size": 13686,
+      "support_density": 0.6338165146112166,
+      "baseline_alarm_count": 16,
+      "baseline_duty": 0.6366878154957625,
+      "baseline_longest_fraction": 0.5455934793683138,
+      "admissible_additions": 7907,
+      "evaluated_additions": 7907,
+      "changed_alarm_additions": 7893,
+      "coverage_changing_additions": 7893,
+      "max_score_loss": 11781,
+      "max_native_loss": 94296,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 3,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          3,
+          6
+        ],
+        "near30": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1
+        ],
+        "near30": [
+          2,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 1,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 8,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 8,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 3,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 1,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 8,
+        "near30": 9
+      },
+      "seconds": 0.37,
+      "baseline_duty_score_index": 0.6366878154957625,
+      "baseline_longest_fraction_score_index": 0.5455934793683138,
+      "baseline_duty_native": 0.6416629533393904,
+      "baseline_longest_fraction_native": 0.5457375825371381
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "domain": "exhaustive",
+      "budget": 0.1,
+      "threshold": 0.256624188725,
+      "candidate_support_size": 172801,
+      "support_density": 1.0,
+      "baseline_alarm_count": 1,
+      "baseline_duty": 1.0,
+      "baseline_longest_fraction": 1.0,
+      "admissible_additions": 0,
+      "evaluated_additions": 0,
+      "changed_alarm_additions": 0,
+      "coverage_changing_additions": 0,
+      "max_score_loss": 0,
+      "max_native_loss": 0,
+      "max_labelled_loss": 0,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 14,
+        "strict": 0,
+        "near30": 14
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [],
+        "strict": [],
+        "near30": []
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "group_witness_positions": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "settings": [
+        {
+          "domain": "exhaustive",
+          "budget": 0.1
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.2
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 0.5
+        },
+        {
+          "domain": "exhaustive",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 4,
+      "setting_baseline_detected": {
+        "overlap": 56,
+        "strict": 0,
+        "near30": 56
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "setting_witness_pairs": {
+        "overlap": 0,
+        "strict": 0,
+        "near30": 0
+      },
+      "seconds": 0.05,
+      "baseline_duty_score_index": 1.0,
+      "baseline_longest_fraction_score_index": 1.0,
+      "baseline_duty_native": 1.0,
+      "baseline_longest_fraction_native": 1.0
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.1,
+      "threshold": 134.544399866333,
+      "candidate_support_size": 95266,
+      "support_density": 0.5513046799497688,
+      "baseline_alarm_count": 5,
+      "baseline_duty": 0.5514088460136226,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 77535,
+      "evaluated_additions": 77535,
+      "changed_alarm_additions": 77531,
+      "coverage_changing_additions": 77531,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3
+        ],
+        "near30": [
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.1
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 1.7,
+      "baseline_duty_score_index": 0.5514088460136226,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5514088460136226,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.2,
+      "threshold": 70.280487308797,
+      "candidate_support_size": 95271,
+      "support_density": 0.551333614967506,
+      "baseline_alarm_count": 6,
+      "baseline_duty": 0.5514609290455496,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 77530,
+      "evaluated_additions": 77530,
+      "changed_alarm_additions": 77525,
+      "coverage_changing_additions": 77525,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          3
+        ],
+        "near30": [
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.2
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 10,
+        "strict": 1,
+        "near30": 10
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 1.89,
+      "baseline_duty_score_index": 0.5514609290455496,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5514609290455496,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 0.5,
+      "threshold": 41.20751373698,
+      "candidate_support_size": 95803,
+      "support_density": 0.5544123008547405,
+      "baseline_alarm_count": 21,
+      "baseline_duty": 0.5549099831598197,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 76998,
+      "evaluated_additions": 76998,
+      "changed_alarm_additions": 76974,
+      "coverage_changing_additions": 76974,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 11,
+        "strict": 2,
+        "near30": 11
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          3
+        ],
+        "near30": [
+          1,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 0.5
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 11,
+        "strict": 2,
+        "near30": 11
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 4.23,
+      "baseline_duty_score_index": 0.5549099831598197,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5549099831598197,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    },
+    {
+      "stream": "wadi_pca_spe_corr",
+      "domain": "published_grid",
+      "budget": 1.0,
+      "threshold": 31.085639975313,
+      "candidate_support_size": 96045,
+      "support_density": 0.5558127557132192,
+      "baseline_alarm_count": 36,
+      "baseline_duty": 0.5566692322382394,
+      "baseline_longest_fraction": 0.5452977702675331,
+      "admissible_additions": 76756,
+      "evaluated_additions": 76756,
+      "changed_alarm_additions": 76717,
+      "coverage_changing_additions": 76717,
+      "max_score_loss": 94228,
+      "max_native_loss": 94228,
+      "max_labelled_loss": 3923,
+      "count_unit": "unique_threshold_group",
+      "group_baseline_detected": {
+        "overlap": 12,
+        "strict": 3,
+        "near30": 12
+      },
+      "group_baseline_detected_ids": {
+        "overlap": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [
+          1,
+          3,
+          4
+        ],
+        "near30": [
+          1,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_vulnerable_episodes": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_vulnerable_episode_ids": {
+        "overlap": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "strict": [],
+        "near30": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "group_max_simultaneous_episode_loss": {
+        "overlap": 8,
+        "strict": 0,
+        "near30": 8
+      },
+      "group_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "group_witness_positions": {
+        "overlap": 2,
+        "strict": 0,
+        "near30": 2
+      },
+      "settings": [
+        {
+          "domain": "published_grid",
+          "budget": 1.0
+        }
+      ],
+      "settings_count": 1,
+      "setting_baseline_detected": {
+        "overlap": 12,
+        "strict": 3,
+        "near30": 12
+      },
+      "setting_vulnerable_evaluations": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "setting_witness_pairs": {
+        "overlap": 9,
+        "strict": 0,
+        "near30": 9
+      },
+      "seconds": 6.59,
+      "baseline_duty_score_index": 0.5566692322382394,
+      "baseline_longest_fraction_score_index": 0.5452977702675331,
+      "baseline_duty_native": 0.5566692322382394,
+      "baseline_longest_fraction_native": 0.5452977702675331
+    }
+  ],
+  "field_units": {
+    "baseline_duty": "score-index coverage positions / T (alias of baseline_duty_score_index)",
+    "baseline_longest_fraction": "score-index longest alarm / T (alias)",
+    "baseline_duty_native": "native alarm samples / native attack partition length",
+    "baseline_longest_fraction_native": "longest native alarm / native attack partition length"
+  },
+  "distribution_note": "Aggregate and per-setting evidence only. Detailed representative witness records (addition positions and before/after alarm interval lists) are not included in the public reference evidence; authorized data holders can regenerate them with experiments/masking/census_suppression.py."
+}

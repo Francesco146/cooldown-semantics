@@ -1,0 +1,50 @@
+{
+  "git_head": "3da8c0f326185c6a392b24c34d14eead61287630",
+  "files": {
+    "calibration_sweep": {
+      "path": "results/sensitivity/sweep_calibration.json",
+      "sha256": "c924a82c15f6c856a192e241020efd59fed070ef8f1737c6fea6f6b93510c850"
+    },
+    "calibration_c10": {
+      "path": "results/calibration/c10_suppression_calibration.json",
+      "sha256": "4551abe78e044b86f3cb536582542324b2ab3e5e92b18719dbd97e03edbbe00f"
+    },
+    "calibration_c6": {
+      "path": "results/calibration/c6_three_policy_calibration.json",
+      "sha256": "6ac24518900cd4562a52e02a78a5a39ee2bc1ae2c9d0c3d0b35e1971b138c519"
+    },
+    "crossed_c6": {
+      "path": "results/detection/c6_crossed_detection.csv",
+      "sha256": "2309efb1ba8b181026ba0ab310d966666dc432a83cebcfe6419c3a4abf8e3ef1"
+    },
+    "comparison_c10": {
+      "path": "results/detection/c10_tr_comparison.json",
+      "sha256": "4728a760127677b199e30cf2c505fd9ab904d7168a595d311b0305dde10562e7"
+    },
+    "comparison_c6": {
+      "path": "results/detection/c6_tr_comparison.json",
+      "sha256": "07e58303865fc6aad3fd15815441a3f673021d6b9d9b207e8b99178352c997f3"
+    }
+  },
+  "sanitised_or_unavailable_entries": {
+    "census_c10": {
+      "note": "public snapshot sanitises detailed witness fields; original checksum not enforceable"
+    },
+    "census_c6": {
+      "note": "public snapshot sanitises detailed witness fields; original checksum not enforceable"
+    },
+    "crossed_c10": {
+      "path": "results/detection/c10_crossed_detection.csv",
+      "original_sha256": "d4672e44d11bc910cee4fbe8b6723c7192744c4dfce4a5ba2c0d4cb5c0f20912",
+      "current_sha256": "4478881f83aa56ac271c3175fcc955c118298366946155e31d6bb44b6e2a0a01",
+      "note": "not byte-identical in the public snapshot; not enforced"
+    },
+    "tr_c10": {
+      "note": "public snapshot sanitises detailed witness fields; original checksum not enforceable"
+    },
+    "tr_c6": {
+      "note": "public snapshot sanitises detailed witness fields; original checksum not enforceable"
+    }
+  },
+  "scope": "entries retained where the public file is byte-identical to the recorded pre-sweep file"
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cooldown-semantics"
+version = "1.0.0rc1"
+description = "Artifact for Cooldown Policies in ICS Anomaly Detection: Alarm Masking and Threshold Calibration"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+scoring = ["pandas>=2.0", "scikit-learn>=1.3", "openpyxl>=3.1"]
+
+[project.scripts]
+cooldown-verify = "cooldown_semantics.verify:main"
+cooldown-summary = "cooldown_semantics.summary:main"
+cooldown-generate-scores = "cooldown_semantics.detectors.baseline_scores:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,84 @@
+{
+  "swat": {
+    "all_pointwise_configurations": 48,
+    "nonvacuous_configurations": 42,
+    "full_support_configurations": 6,
+    "nonvacuous": {
+      "configurations": 42,
+      "channels_reaching_counts": {
+        "2": 42
+      },
+      "min": 2,
+      "max": 2
+    },
+    "full_support": {
+      "configurations": 6,
+      "channels_reaching_counts": {
+        "20": 6
+      },
+      "min": 20,
+      "max": 20
+    },
+    "nonvacuous_thresholds": [
+      390.4615284140956,
+      391.1637041267551,
+      18305.78279349706,
+      18307.130036758394,
+      18321.29714167833,
+      18328.04388332296,
+      18328.717504953627
+    ],
+    "full_support_thresholds": [
+      3.09282250205648,
+      3.114446201536336
+    ],
+    "nonvacuous_channel_counts": [
+      2
+    ],
+    "full_support_channel_counts": [
+      20
+    ]
+  },
+  "wadi": {
+    "all_pointwise_configurations": 48,
+    "nonvacuous_configurations": 44,
+    "full_support_configurations": 4,
+    "nonvacuous": {
+      "configurations": 44,
+      "channels_reaching_counts": {
+        "1": 44
+      },
+      "min": 1,
+      "max": 1
+    },
+    "full_support": {
+      "configurations": 4,
+      "channels_reaching_counts": {
+        "39": 4
+      },
+      "min": 39,
+      "max": 39
+    },
+    "nonvacuous_thresholds": [
+      11549.84567473903,
+      12499.335307385723,
+      12499.647003805081,
+      12508.31216426322,
+      12563.54476977336,
+      12572.708644502469,
+      12680.493266316278,
+      12695.080658742208,
+      12735.850550394163,
+      12769.13972798154
+    ],
+    "full_support_thresholds": [
+      1.2840558022547561
+    ],
+    "nonvacuous_channel_counts": [
+      1
+    ],
+    "full_support_channel_counts": [
+      39
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "rows": 1008,
+  "exact_scan_rows": 576,
+  "per_width": {
+    "5": 144,
+    "6": 144,
+    "8": 144,
+    "10": 144,
+    "11": 144,
+    "12": 144,
+    "15": 144
+  },
+  "witnesses_recomputed": 15,
+  "harness_samples": 5,
+  "calibration_and_main_results_unchanged": true,
+  "errors": [],
+  "notes": [
+    "witnesses recomputed: 15",
+    "harness agreement sampled: 5"
+  ]
+}

@@ -1,0 +1,11 @@
+width,policy,metric,n,min,p5,p25,median,p75,p95,max,mean,n_complete,fraction_complete,note
+10,tr,f_score,606,0.2,0.666667,0.956104,1,1,1,1,0.939751,426,0.70297,
+10,tr,f_native,606,0.2,0.642102,0.982063,1,1,1,1,0.945838,440,0.726073,
+10,coal,f_score,611,1,1,1,1,1,1,1,1,611,1,
+10,coal,f_native,611,1,1,1,1,1,1,1,1,611,1,
+10,supp,guaranteed_fraction,0,,,,,,,,,0,,"no established certificate; detected=850, vacuous full-support=567, perturbable=283"
+6,tr,f_score,606,1,1,1,1,1,1,1,1,606,1,
+6,tr,f_native,606,1,1,1,1,1,1,1,1,606,1,
+6,coal,f_score,611,1,1,1,1,1,1,1,1,611,1,
+6,coal,f_native,611,1,1,1,1,1,1,1,1,611,1,
+6,supp,guaranteed_fraction,0,,,,,,,,,0,,"no established certificate; detected=779, vacuous full-support=406, perturbable=373"

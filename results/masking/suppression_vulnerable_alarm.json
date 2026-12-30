@@ -1,0 +1,37 @@
+{
+  "schema": "SUPPRESSION_VULNERABLE_ALARM/1",
+  "question": "Alarm structure of the suppression-vulnerable overlap episode-setting pairs: a single overlapping alarm, starting before the episode onset",
+  "criterion": "For each vulnerable overlap pair in the suppression census, the baseline suppression alarms at the group threshold are recomputed from the frozen attack array and expanded to native intervals; the pair is counted when exactly one alarm overlaps the episode and that alarm starts before the labeled onset.",
+  "params": {
+    "d": 2,
+    "g": 5,
+    "m": 2,
+    "mu": 1
+  },
+  "inputs": {
+    "census": "results/masking/c{width}_suppression_census.json",
+    "cells": "results/metadata/cells.json",
+    "attack_arrays": "twelve frozen .npy arrays (docs/DATA.md)"
+  },
+  "widths": {
+    "10": {
+      "c": 10,
+      "vulnerable_overlap_pairs": 209,
+      "single_overlapping_alarm": 209,
+      "alarm_starts_before_onset": 209,
+      "exceptions": []
+    },
+    "6": {
+      "c": 6,
+      "vulnerable_overlap_pairs": 270,
+      "single_overlapping_alarm": 270,
+      "alarm_starts_before_onset": 270,
+      "exceptions": []
+    }
+  },
+  "notes": [
+    "Pairs are episode-setting evaluations, the unit of the suppression censuses.",
+    "Alarm overlaps use the overlap rule on inclusive native intervals.",
+    "All vulnerable overlap pairs satisfy both properties; the exceptions list is empty."
+  ]
+}

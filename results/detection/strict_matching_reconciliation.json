@@ -1,0 +1,106 @@
+{
+  "provenance": {
+    "script": "experiments/detection/reconcile_strict_matching.py",
+    "sources": [
+      "results/detection/c10_crossed_detection.csv",
+      "results/detection/c6_crossed_detection.csv"
+    ],
+    "selected_thresholds": "diagonal rows (threshold_source == policy) in the crossed-detection records",
+    "strict_rule": "strict post-onset matching: alarm start at or after episode onset",
+    "definitions": {
+      "setting": "score stream + candidate domain + event budget (and cooldown width c)",
+      "distinct_threshold_comparison": "one distinct selected threshold per setting; when TR and coalescing select the same threshold, counted once",
+      "episode_setting_pair": "episode in a setting, counted once even if it disagrees at both thresholds",
+      "episode_setting_threshold_triple": "episode in a setting at one distinct selected threshold"
+    }
+  },
+  "by_width": {
+    "10": {
+      "different_selected_thresholds": {
+        "settings": 16,
+        "distinct_threshold_comparisons": 32,
+        "episode_setting_threshold_comparisons": 742,
+        "tr_only_strict": 8,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 8,
+        "disagreeing_episode_setting_threshold_triples": 8
+      },
+      "coincident_selected_thresholds": {
+        "settings": 32,
+        "distinct_threshold_comparisons": 32,
+        "episode_setting_threshold_comparisons": 805,
+        "tr_only_strict": 2,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 2,
+        "disagreeing_episode_setting_threshold_triples": 2
+      },
+      "all_settings": {
+        "settings": 48,
+        "distinct_threshold_comparisons": 64,
+        "episode_setting_threshold_comparisons": 1547,
+        "tr_only_strict": 10,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 10,
+        "disagreeing_episode_setting_threshold_triples": 10
+      }
+    },
+    "6": {
+      "different_selected_thresholds": {
+        "settings": 9,
+        "distinct_threshold_comparisons": 18,
+        "episode_setting_threshold_comparisons": 462,
+        "tr_only_strict": 2,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 2,
+        "disagreeing_episode_setting_threshold_triples": 2
+      },
+      "coincident_selected_thresholds": {
+        "settings": 39,
+        "distinct_threshold_comparisons": 39,
+        "episode_setting_threshold_comparisons": 945,
+        "tr_only_strict": 0,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 0,
+        "disagreeing_episode_setting_threshold_triples": 0
+      },
+      "all_settings": {
+        "settings": 48,
+        "distinct_threshold_comparisons": 57,
+        "episode_setting_threshold_comparisons": 1407,
+        "tr_only_strict": 2,
+        "coalescing_only_strict": 0,
+        "distinct_disagreeing_episode_setting_pairs": 2,
+        "disagreeing_episode_setting_threshold_triples": 2
+      }
+    }
+  },
+  "both_widths": {
+    "different_selected_thresholds": {
+      "settings": 25,
+      "distinct_threshold_comparisons": 50,
+      "episode_setting_threshold_comparisons": 1204,
+      "tr_only_strict": 10,
+      "coalescing_only_strict": 0,
+      "disagreeing_episode_setting_threshold_triples": 10,
+      "distinct_disagreeing_episode_setting_pairs": 10
+    },
+    "coincident_selected_thresholds": {
+      "settings": 71,
+      "distinct_threshold_comparisons": 71,
+      "episode_setting_threshold_comparisons": 1750,
+      "tr_only_strict": 2,
+      "coalescing_only_strict": 0,
+      "disagreeing_episode_setting_threshold_triples": 2,
+      "distinct_disagreeing_episode_setting_pairs": 2
+    },
+    "all_settings": {
+      "settings": 96,
+      "distinct_threshold_comparisons": 121,
+      "episode_setting_threshold_comparisons": 2954,
+      "tr_only_strict": 12,
+      "coalescing_only_strict": 0,
+      "disagreeing_episode_setting_threshold_triples": 12,
+      "distinct_disagreeing_episode_setting_pairs": 12
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "swat": {
+    "nominal": {
+      "channels": 25,
+      "fit_samples": 236700,
+      "calibration_samples": 236700,
+      "distinct_values": {
+        "min": 37.0,
+        "median": 923.0,
+        "max": 6737.0
+      },
+      "fraction_within_1_mad": {
+        "min": 0.2823574144486692,
+        "median": 0.6228073510773131,
+        "max": 0.9593113645965357
+      },
+      "fraction_within_3_mad": {
+        "min": 0.4970152091254753,
+        "median": 0.8475496408956485,
+        "max": 1.0
+      },
+      "fraction_gt_3": {
+        "min": 0.0,
+        "median": 0.1524503591043515,
+        "max": 0.5029847908745247
+      },
+      "fraction_gt_5": {
+        "min": 0.0,
+        "median": 0.048126320236586397,
+        "max": 0.27943810730882973
+      },
+      "fraction_gt_10": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.2783206590621039
+      },
+      "fraction_gt_100": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.25508449514152937
+      },
+      "standardized_deviation_percentiles": {
+        "p50": {
+          "min": 0.0,
+          "median": 0.7099837124731551,
+          "max": 3.0229026465597393
+        },
+        "p90": {
+          "min": 0.6744201880580414,
+          "median": 4.259135801930648,
+          "max": 20909.63382234034
+        },
+        "p99": {
+          "min": 1.2853690476887243,
+          "median": 6.263171282363333,
+          "max": 20909.63382234034
+        },
+        "p99_9": {
+          "min": 1.3193001110130933,
+          "median": 6.923192739011287,
+          "max": 20909.63382234034
+        },
+        "p99_99": {
+          "min": 1.3534005353381784,
+          "median": 7.161229724448996,
+          "max": 20909.63382234034
+        },
+        "max": {
+          "min": 1.3710755984650354,
+          "median": 7.57771706372914,
+          "max": 20909.63382234034
+        }
+      },
+      "runs_above_10_mad": {
+        "total_runs": 1248,
+        "isolated_runs": 0,
+        "multi_sample_runs": 1248,
+        "longest_run": 58538,
+        "channels_with_any_run": 8
+      },
+      "calibration_to_fit_mad_ratio": {
+        "min": 2.0833333329041608e-10,
+        "median": 0.8845876845586097,
+        "max": 2.0001418640927837
+      },
+      "note": "Aggregate only; no channel names, replacement values, or sample coordinates are exported."
+    },
+    "pca_spe": {
+      "pca_components": 12,
+      "channels": 25,
+      "thresholds": [
+        {
+          "threshold": 0.1295446280265088,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 0.1684202527527411,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 8.867603127535565,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 8.873930868546068,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 8.938475029450892,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 9.156676219744043,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 9.159005749235966,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 9.785063879026225,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 9.79479240995809,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.101977283025553,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.197653462788852,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.285054574260139,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.331446968562524,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.645795507049574,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 10.663279223259845,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 11.431672447979988,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 11.526339703198543,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 11.54441102359209,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 11.600692929194214,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 11.683948747085363,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 12.621642611408204,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 12.96064591085203,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 13.141177812690486,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 13.31852453572467,
+          "channels_reaching_anywhere": 25,
+          "channel_fraction": 1.0
+        }
+      ],
+      "channels_reaching_min": 25,
+      "channels_reaching_max": 25,
+      "top1_over_top2": 1.0005394263350775,
+      "top1_over_median": 1.002456053639803,
+      "scope": "Per-channel global maximum over all attack positions; aggregate counts only, no channel names or positions."
+    }
+  },
+  "wadi": {
+    "nominal": {
+      "channels": 39,
+      "fit_samples": 604800,
+      "calibration_samples": 604801,
+      "distinct_values": {
+        "min": 59.0,
+        "median": 51469.0,
+        "max": 155697.0
+      },
+      "fraction_within_1_mad": {
+        "min": 0.4700723627047266,
+        "median": 0.6725713685752575,
+        "max": 0.8980647337427796
+      },
+      "fraction_within_3_mad": {
+        "min": 0.7036121828602986,
+        "median": 0.93199327712196,
+        "max": 1.0
+      },
+      "fraction_gt_3": {
+        "min": 0.0,
+        "median": 0.06800672287803995,
+        "max": 0.2963878171397014
+      },
+      "fraction_gt_5": {
+        "min": 0.0,
+        "median": 0.010010739078423382,
+        "max": 0.2754280130390104
+      },
+      "fraction_gt_10": {
+        "min": 0.0,
+        "median": 0.00035879599967261934,
+        "max": 0.27494603592424277
+      },
+      "fraction_gt_100": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 0.27451779553753675
+      },
+      "standardized_deviation_percentiles": {
+        "p50": {
+          "min": 0.3372453615407872,
+          "median": 0.6920911036480499,
+          "max": 1.027179293333019
+        },
+        "p90": {
+          "min": 1.0117360846223615,
+          "median": 2.3018993369135843,
+          "max": 11989.39996531692
+        },
+        "p99": {
+          "min": 1.5588457726602951,
+          "median": 5.000469246954163,
+          "max": 12360.44338292004
+        },
+        "p99_9": {
+          "min": 1.686226807703936,
+          "median": 8.148871626562007,
+          "max": 12586.360947670326
+        },
+        "p99_99": {
+          "min": 1.686226807703936,
+          "median": 13.60146580054061,
+          "max": 12777.43085273645
+        },
+        "max": {
+          "min": 1.9465398717261613,
+          "median": 30.709022613491207,
+          "max": 12942.193580008803
+        }
+      },
+      "runs_above_10_mad": {
+        "total_runs": 8333,
+        "isolated_runs": 0,
+        "multi_sample_runs": 8333,
+        "longest_run": 12380,
+        "channels_with_any_run": 28
+      },
+      "calibration_to_fit_mad_ratio": {
+        "min": 0.35599622285782,
+        "median": 0.9942718029500216,
+        "max": 1.925776670880105
+      },
+      "note": "Aggregate only; no channel names, replacement values, or sample coordinates are exported."
+    },
+    "pca_spe": {
+      "pca_components": 18,
+      "channels": 39,
+      "thresholds": [
+        {
+          "threshold": 0.2566241887248989,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 30.195630469535406,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 30.34988524501972,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 30.409429354503587,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 31.085639975312688,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 40.58717566332746,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 41.02406484553795,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 41.2075137369804,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 63.359353511426775,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 63.573738379957746,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 70.28048730879735,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 104.44014199100172,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        },
+        {
+          "threshold": 134.5443998663332,
+          "channels_reaching_anywhere": 39,
+          "channel_fraction": 1.0
+        }
+      ],
+      "channels_reaching_min": 39,
+      "channels_reaching_max": 39,
+      "top1_over_top2": 1.000930260381597,
+      "top1_over_median": 1.0011441434050765,
+      "scope": "Per-channel global maximum over all attack positions; aggregate counts only, no channel names or positions."
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+ "schema": "STABILITY_COUNTEREXAMPLES/1",
+ "note": "In the unstable TR regime the grouped-addition bound |C_TR(X)\\C_TR(Y)| <= lambda can fail already for one addition (A singleton, admissible under the grouped condition). Witnesses found by deterministic random search and re-verified independently here.",
+ "witnesses": [
+  {
+   "label": "unstable_c12",
+   "d": 2,
+   "g": 5,
+   "m": 2,
+   "c": 12,
+   "T": 40,
+   "X": [
+    11,
+    22,
+    33
+   ],
+   "A": [
+    0
+   ],
+   "lambda": 6,
+   "stable": false,
+   "regular": true,
+   "loss": 10,
+   "bound_violated": true,
+   "A_in_one_stage_interval_of_Y": true,
+   "stage_X": [
+    [
+     9,
+     13
+    ],
+    [
+     20,
+     24
+    ],
+    [
+     31,
+     35
+    ]
+   ],
+   "stage_Y": [
+    [
+     0,
+     2
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     20,
+     24
+    ],
+    [
+     31,
+     35
+    ]
+   ],
+   "events_X": [
+    [
+     9,
+     13
+    ],
+    [
+     31,
+     35
+    ]
+   ],
+   "events_Y": [
+    [
+     0,
+     2
+    ],
+    [
+     20,
+     24
+    ]
+   ]
+  },
+  {
+   "label": "unstable_c11",
+   "d": 2,
+   "g": 5,
+   "m": 2,
+   "c": 11,
+   "T": 60,
+   "X": [
+    6,
+    25,
+    36,
+    50,
+    52
+   ],
+   "A": [
+    14
+   ],
+   "lambda": 5,
+   "stable": false,
+   "regular": true,
+   "loss": 7,
+   "bound_violated": true,
+   "A_in_one_stage_interval_of_Y": true,
+   "stage_X": [
+    [
+     4,
+     8
+    ],
+    [
+     23,
+     27
+    ],
+    [
+     34,
+     38
+    ],
+    [
+     48,
+     54
+    ]
+   ],
+   "stage_Y": [
+    [
+     4,
+     16
+    ],
+    [
+     23,
+     27
+    ],
+    [
+     34,
+     38
+    ],
+    [
+     48,
+     54
+    ]
+   ],
+   "events_X": [
+    [
+     4,
+     8
+    ],
+    [
+     23,
+     27
+    ],
+    [
+     48,
+     54
+    ]
+   ],
+   "events_Y": [
+    [
+     4,
+     16
+    ],
+    [
+     34,
+     38
+    ],
+    [
+     50,
+     54
+    ]
+   ]
+  },
+  {
+   "label": "unstable_c15",
+   "d": 2,
+   "g": 5,
+   "m": 2,
+   "c": 15,
+   "T": 60,
+   "X": [
+    16,
+    31,
+    44,
+    45,
+    54
+   ],
+   "A": [
+    4
+   ],
+   "lambda": 9,
+   "stable": false,
+   "regular": true,
+   "loss": 12,
+   "bound_violated": true,
+   "A_in_one_stage_interval_of_Y": true,
+   "stage_X": [
+    [
+     14,
+     18
+    ],
+    [
+     29,
+     33
+    ],
+    [
+     42,
+     56
+    ]
+   ],
+   "stage_Y": [
+    [
+     2,
+     6
+    ],
+    [
+     14,
+     18
+    ],
+    [
+     29,
+     33
+    ],
+    [
+     42,
+     56
+    ]
+   ],
+   "events_X": [
+    [
+     14,
+     18
+    ],
+    [
+     42,
+     56
+    ]
+   ],
+   "events_Y": [
+    [
+     2,
+     6
+    ],
+    [
+     29,
+     33
+    ],
+    [
+     49,
+     56
+    ]
+   ]
+  }
+ ]
+}

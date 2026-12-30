@@ -1,0 +1,132 @@
+{
+  "c": 6,
+  "rows": 144,
+  "settings": 48,
+  "count_unit": "episode_setting_evaluation",
+  "stratum_settings": {
+    "all_settings": 48,
+    "admits_additions": 34,
+    "no_admissible_addition": 14
+  },
+  "thresholds": "each policy at its own independently selected c = 6 threshold",
+  "tr_source": "measured at c = 6 by run_c6_tr_vulnerability.py (not the c = 10 record)",
+  "empty_support_groups": 4,
+  "totals": {
+    "overlap": {
+      "tr_detected": 606,
+      "supp_detected": 779,
+      "common_detected": 584,
+      "tr_own_vulnerable": 0,
+      "supp_own_vulnerable": 270,
+      "tr_vulnerable_in_common": 0,
+      "supp_vulnerable_in_common": 270
+    },
+    "strict": {
+      "tr_detected": 156,
+      "supp_detected": 99,
+      "common_detected": 96,
+      "tr_own_vulnerable": 10,
+      "supp_own_vulnerable": 6,
+      "tr_vulnerable_in_common": 5,
+      "supp_vulnerable_in_common": 6
+    },
+    "near30": {
+      "tr_detected": 606,
+      "supp_detected": 780,
+      "common_detected": 584,
+      "tr_own_vulnerable": 0,
+      "supp_own_vulnerable": 263,
+      "tr_vulnerable_in_common": 0,
+      "supp_vulnerable_in_common": 263
+    }
+  },
+  "stratified": {
+    "all_settings": {
+      "overlap": {
+        "tr_detected": 606,
+        "supp_detected": 779,
+        "common_detected": 584,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 270,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 270
+      },
+      "strict": {
+        "tr_detected": 156,
+        "supp_detected": 99,
+        "common_detected": 96,
+        "tr_own_vulnerable": 10,
+        "supp_own_vulnerable": 6,
+        "tr_vulnerable_in_common": 5,
+        "supp_vulnerable_in_common": 6
+      },
+      "near30": {
+        "tr_detected": 606,
+        "supp_detected": 780,
+        "common_detected": 584,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 263,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 263
+      }
+    },
+    "admits_additions": {
+      "overlap": {
+        "tr_detected": 392,
+        "supp_detected": 373,
+        "common_detected": 370,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 270,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 270
+      },
+      "strict": {
+        "tr_detected": 98,
+        "supp_detected": 99,
+        "common_detected": 96,
+        "tr_own_vulnerable": 6,
+        "supp_own_vulnerable": 6,
+        "tr_vulnerable_in_common": 5,
+        "supp_vulnerable_in_common": 6
+      },
+      "near30": {
+        "tr_detected": 392,
+        "supp_detected": 374,
+        "common_detected": 370,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 263,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 263
+      }
+    },
+    "no_admissible_addition": {
+      "overlap": {
+        "tr_detected": 214,
+        "supp_detected": 406,
+        "common_detected": 214,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 0,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 0
+      },
+      "strict": {
+        "tr_detected": 58,
+        "supp_detected": 0,
+        "common_detected": 0,
+        "tr_own_vulnerable": 4,
+        "supp_own_vulnerable": 0,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 0
+      },
+      "near30": {
+        "tr_detected": 214,
+        "supp_detected": 406,
+        "common_detected": 214,
+        "tr_own_vulnerable": 0,
+        "supp_own_vulnerable": 0,
+        "tr_vulnerable_in_common": 0,
+        "supp_vulnerable_in_common": 0
+      }
+    }
+  }
+}

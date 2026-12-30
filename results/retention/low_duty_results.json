@@ -1,0 +1,362 @@
+{
+  "schema": "LOW_DUTY_VERIFICATION/1",
+  "inputs": {
+    "c10_crossed_detection": {
+      "path": "results/detection/c10_crossed_detection.csv",
+      "sha256": "4478881f83aa56ac271c3175fcc955c118298366946155e31d6bb44b6e2a0a01"
+    },
+    "c10_suppression_census": {
+      "path": "results/masking/c10_suppression_census.json",
+      "sha256": "96a7391282ef20a4087ddeecee7b3ee1f8bc62ac4ae73cbc3e97c53baad4134b"
+    },
+    "retained_records": {
+      "path": "results/retention/retained_records.csv",
+      "sha256": "600fb82b8761337bf80b0e6701caa1372525cb19db48b09b0fbada5c4b38d7d1"
+    },
+    "retained_aggregates": {
+      "path": "results/retention/retained_aggregates.json",
+      "sha256": "2c035b80a9031a226bd3284b2ddf4f05aef3104806a8c2de1eb5720f60288e0c"
+    },
+    "frozen_cells": {
+      "path": "results/metadata/cells.json",
+      "sha256": "d223312e6632b138bd6c8a37ecd18816b67b07e9adb058fc9b0c80f53b17529e"
+    },
+    "frozen_arrays": "authorized local frozen arrays (not distributed)"
+  },
+  "task_a_tr_retention": {
+    "population": {
+      "settings": 48,
+      "initially_detected_pairs": 606
+    },
+    "all_tr": {
+      "n_pairs": 606,
+      "mean_native_retained_fraction": 0.9458382388036617,
+      "complete_native_pairs": 440,
+      "complete_native_pct": 72.60726072607261
+    },
+    "high_duty": {
+      "definition": "2 * covered_native_samples > total_native_samples",
+      "settings": 32,
+      "settings_by_dataset": {
+        "swat": 8,
+        "wadi": 24
+      },
+      "all_24_wadi_settings": true,
+      "all_wadi_settings": true,
+      "initially_detected_pairs": 517,
+      "certified_pairs": 517
+    },
+    "mid_duty": {
+      "settings": 2,
+      "initially_detected_pairs": 28
+    },
+    "low_duty": {
+      "definition": "20 * covered_native_samples <= total_native_samples",
+      "settings": 14,
+      "settings_by_dataset": {
+        "swat": 14
+      },
+      "settings_by_detector": {
+        "pointwise": 8,
+        "windowed": 6
+      },
+      "initially_detected_pairs": 61,
+      "certified_pairs": 61,
+      "native_retained_fraction": {
+        "n": 61,
+        "mean": 0.8174071190014706,
+        "min": 0.42857142857142855,
+        "median": 0.8181818181818182,
+        "complete_native_pairs": 11,
+        "complete_native_pct": 18.0327868852459,
+        "complete_score_pairs": 7
+      },
+      "difference_from_overall_pp": -12.843111980219113
+    },
+    "bands": {
+      "le5": {
+        "settings": 14,
+        "detected": 61,
+        "certified": 61,
+        "complete_native": 11,
+        "complete_score": 7,
+        "n": 61,
+        "mean": 0.8174071190014706,
+        "min": 0.42857142857142855,
+        "median": 0.8181818181818182
+      },
+      "mid": {
+        "settings": 2,
+        "detected": 28,
+        "certified": 28,
+        "complete_native": 12,
+        "complete_score": 10,
+        "n": 28,
+        "mean": 0.8484157995110991,
+        "min": 0.4576271186440678,
+        "median": 0.8552331606217616
+      },
+      "gt50": {
+        "settings": 32,
+        "detected": 517,
+        "certified": 517,
+        "complete_native": 417,
+        "complete_score": 409,
+        "n": 517,
+        "mean": 0.9662678840805,
+        "min": 0.2,
+        "median": 1.0
+      }
+    },
+    "independent_reconstruction": {
+      "method": "frozen score arrays -> support -> stage -> emission -> native interval union",
+      "duty_max_abs_error_vs_artifact": 0.0,
+      "low_pair_checks": 61,
+      "low_pair_mismatches": 0,
+      "low_pairs_all_recomputed_match": true,
+      "pointwise_score_native_mismatches": 0,
+      "all_fractions_in_unit_interval": true,
+      "all_tr_records_use_suffix_certificate": true
+    }
+  },
+  "task_b_suppression_vulnerability": {
+    "population": {
+      "settings": 48,
+      "initially_detected_pairs": 850,
+      "vacuous_full_support_pairs": 567,
+      "perturbable_detected_pairs": 283,
+      "vulnerable_pairs": 209,
+      "detail_mismatches_only_vs_artifact": 0
+    },
+    "duty_bands": {
+      "le5": {
+        "settings": 7,
+        "detected": 30,
+        "vulnerable": 8,
+        "perturbable_detected": 30,
+        "perturbable_vulnerable": 8
+      },
+      "mid": {
+        "settings": 2,
+        "detected": 17,
+        "vulnerable": 6,
+        "perturbable_detected": 17,
+        "perturbable_vulnerable": 6
+      },
+      "gt50": {
+        "settings": 39,
+        "detected": 803,
+        "vulnerable": 195,
+        "perturbable_detected": 236,
+        "perturbable_vulnerable": 195
+      }
+    },
+    "high_duty": {
+      "definition": "2 * covered_native_samples > total_native_samples",
+      "vulnerable_pairs": 195,
+      "pct_of_all_vulnerable": 93.30143540669856,
+      "remaining_vulnerable_pairs": 14,
+      "perturbable_initially_detected_pairs": 236,
+      "vulnerability_rate_within_high_perturbable": 0.826271186440678
+    }
+  },
+  "task_c_suppression_boundary": {
+    "sources": {
+      "supp_census_file": "src/cooldown_semantics/eventizer/suppression_reference.py",
+      "supp_census_function": "suppression_emit",
+      "supp_census_expression": "elif a - anchor - 1 <= c: continue (anchor initialized from last emitted alarm; updated only on emit)",
+      "supp_fast_file": "src/cooldown_semantics/eventizer/suppression_fast.py",
+      "supp_fast_function": "_suppress_from",
+      "supp_fast_expression": "elif a - rho - 1 <= c: continue; on emit rho = b",
+      "independent_kernel": "reference/independent_eventizer/common.py: supp_emit uses anchor is None or a - anchor - 1 > c"
+    },
+    "synthetic_checks": {
+      "gap_equal_c_discarded": {
+        "stage": [
+          [
+            0,
+            4
+          ],
+          [
+            11,
+            15
+          ]
+        ],
+        "c": 6,
+        "expected": [
+          [
+            0,
+            4
+          ]
+        ],
+        "suppression_emit": [
+          [
+            0,
+            4
+          ]
+        ],
+        "supp_fast__suppress_from": [
+          [
+            0,
+            4
+          ]
+        ],
+        "anchor": 4,
+        "pass": true
+      },
+      "gap_c_plus_1_emitted": {
+        "stage": [
+          [
+            0,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "c": 6,
+        "expected": [
+          [
+            0,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "suppression_emit": [
+          [
+            0,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "supp_fast__suppress_from": [
+          [
+            0,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "anchor": 16,
+        "pass": true
+      },
+      "gap_c_minus_1_discarded": {
+        "stage": [
+          [
+            0,
+            4
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "c": 6,
+        "expected": [
+          [
+            0,
+            4
+          ]
+        ],
+        "suppression_emit": [
+          [
+            0,
+            4
+          ]
+        ],
+        "supp_fast__suppress_from": [
+          [
+            0,
+            4
+          ]
+        ],
+        "anchor": 4,
+        "pass": true
+      },
+      "discard_does_not_move_anchor": {
+        "stage": [
+          [
+            0,
+            4
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            21,
+            25
+          ]
+        ],
+        "c": 6,
+        "expected": [
+          [
+            0,
+            4
+          ],
+          [
+            21,
+            25
+          ]
+        ],
+        "suppression_emit": [
+          [
+            0,
+            4
+          ],
+          [
+            21,
+            25
+          ]
+        ],
+        "supp_fast__suppress_from": [
+          [
+            0,
+            4
+          ],
+          [
+            21,
+            25
+          ]
+        ],
+        "anchor": 25,
+        "pass": true
+      },
+      "c6_g5_only_exact_6": {
+        "c": 6,
+        "g": 5,
+        "minimum_stage_gap": 6,
+        "discard_condition": "a - anchor - 1 <= c",
+        "possible_discard_gaps": [
+          6
+        ],
+        "pass": true
+      }
+    },
+    "c6_g5_consequence": {
+      "stage_gap_lower_bound": "g + 1 = 6",
+      "discard_condition": "gap <= c = 6",
+      "only_discardable_gap": 6,
+      "publication_sentence": "At c = 6 and g = 5, suppression can discard a stage interval only when its gap from the last emitted alarm is exactly 6."
+    }
+  },
+  "manuscript_reconciliation": {
+    "sec6_4_517_high_duty_pairs": true,
+    "sec6_4_14_low_duty_settings_all_swat": true,
+    "sec6_4_61_low_duty_pairs_all_certified": true,
+    "sec6_4_low_duty_mean_81_7_pct": true,
+    "sec6_4_low_duty_complete_for_11_native": true,
+    "sec6_4_overall_606_mean_94_6_pct": true,
+    "sec6_1_c6_suppression_only_exact_gap_6": true,
+    "sec3_strict_gap_shift_rule": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "date": "2026-11-02",
+ "et_source": "https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz",
+ "et_sha256": "d5330ebe76cb36cfad3621f2d9c66d0d5894d55a8778dba1f6c21c99a777b035",
+ "et": {
+  "rule_files": 54,
+  "enabled": {"rules": 52803, "threshold": 2477, "detection_filter": 4,
+   "type": {"limit": 2099, "both": 321, "threshold": 57},
+   "track": {"by_src": 2351, "by_dst": 124, "by_both": 2},
+   "limit_count1": 1944,
+   "limit_seconds": {"n": 2099, "min": 3, "median": 60, "max": 3600},
+   "both_seconds": {"n": 321, "min": 1, "median": 120, "max": 3600}},
+  "disabled": {"rules": 19507, "threshold": 530, "detection_filter": 1,
+   "type": {"limit": 292, "threshold": 70, "both": 168},
+   "track": {"by_src": 423, "by_dst": 107},
+   "limit_count1": 236,
+   "limit_seconds": {"n": 292, "min": 3, "median": 300.0, "max": 3600},
+   "both_seconds": {"n": 168, "min": 1, "median": 60.0, "max": 900}}
+ },
+ "wazuh_source": "https://github.com/wazuh/wazuh/archive/refs/tags/v4.9.2.tar.gz",
+ "wazuh_sha256": "6d580155f692aa44da7c416b86a2b00423ee6eed3806320edb1efc63ddcef8c3",
+ "wazuh": {"rule_files": 167, "rules": 4481, "with_ignore": 49, "with_frequency": 208,
+  "ignore_seconds": {"n": 49, "min": 30, "median": 90, "max": 7200},
+  "top_files_with_ignore": [["0391-fortigate_rules.xml", 14], ["0030-postfix_rules.xml", 4],
+   ["0070-netscreenfw_rules.xml", 4], ["0095-sshd_rules.xml", 3], ["0050-ms-exchange_rules.xml", 2]]}
+}
